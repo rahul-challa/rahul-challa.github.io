@@ -4,7 +4,7 @@
 
 ## Current role
 
-- Robotics AI Data & Evaluation Specialist at Google DeepMind (contract via Adecco), Nov 2026 – present. Builds internal operator scripts, UI workflows and telemetry tools (cut manual QA overhead by 15%), debugs terminal-level faults and sensor issues (reduced downtime by 15%), and sustains a 95% data yield across training pipelines with automated session validation and anomaly detection.
+- Robotics Data Engineer at Google DeepMind (contract via Adecco), Nov 2026 – present. Builds internal operator scripts, UI workflows and telemetry tools (cut manual QA overhead by 15%), debugs terminal-level faults and sensor issues (reduced downtime by 15%), and sustains a 95% data yield across training pipelines with automated session validation and anomaly detection.
 
 ## Experience
 
