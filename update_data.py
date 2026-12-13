@@ -263,7 +263,7 @@ def update_leetcode_data():
 # purely local, git-tracked lever.
 PROJECT_EXCLUDED_REPOS = {
     'rahul-challa',   # special GitHub profile README repo
-    'Portfolio',      # this site's own source
+    'rahul-challa.github.io',  # this site's own source (formerly 'Portfolio')
     'CS-208',         # coursework
     'LEETCODE',       # solutions dump - already surfaced via the Profiles section
     'GFG-POTD',       # daily-problem tracker
