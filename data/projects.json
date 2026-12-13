@@ -26,7 +26,7 @@
     {
       "name": "TexMex",
       "displayName": "TexMex \u2013 Live LaTeX Editor for VS Code",
-      "description": "Enabled real-time distributed editing for 1,200+ users by scaling a zero-dependency LaTeX extension and architecting a fault-tolerant WebSocket server for instant state synchronization. Achieved sub-100ms latency on 10K+ line documents by embedding pdf.js and optimizing the TypeScript event loop.",
+      "description": "Built a zero-dependency LaTeX extension for VS Code, with 1,200+ installs, that typesets documents live beside the code using an engine it downloads and verifies itself. Achieved sub-100ms latency on 10K+ line documents by embedding pdf.js and optimizing the TypeScript event loop.",
       "tech": [
         "TypeScript",
         "Node.js",

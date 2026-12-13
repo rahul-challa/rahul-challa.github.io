@@ -135,9 +135,8 @@ def texmex():
         b += text(70, y, str(i + 1).rjust(2), 17, '#3a3b44')
         spans = ''.join(f'<tspan fill="{c}">' + t.replace('&', '&amp;').replace('<', '&lt;') + '</tspan>' for t, c in parts)
         b += f'<text x="120" y="{y}" font-family="{MONO}" font-size="19" font-weight="500" xml:space="preserve">{spans}</text>'
-    # collaborator cursor on the empty line after the equation
+    # cursor on the empty line after the equation
     b += f'<rect x="120" y="562" width="3" height="28" fill="{CLAY}"/>'
-    b += f'<rect x="120" y="530" width="64" height="26" rx="5" fill="{CLAY}"/>' + text(152, 548, 'guest', 14, BG, anchor='middle')
     # divider
     b += f'<line x1="600" y1="92" x2="600" y2="760" stroke="{LINE}"/>'
     # right: rendered page

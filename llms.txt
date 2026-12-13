@@ -15,7 +15,7 @@
 ## Projects
 
 - [Wildfire Twin](https://github.com/rahul-challa/wild-fire-twin): digital-twin disaster simulation on Kafka, Spark, Apache Sedona, H3, DuckDB and Streamlit; sub-30s SLA at 1K concurrent events; P95 spatial-join latency cut by 91% across 11.5M building footprints.
-- [TexMex](https://marketplace.visualstudio.com/items?itemName=RahulChalla.texmex): live LaTeX editor for VS Code with 1,200+ users; zero-dependency extension with a fault-tolerant WebSocket collaboration server and sub-100ms preview latency on 10K+ line documents. Source: https://github.com/rahul-challa/TexMex
+- [TexMex](https://marketplace.visualstudio.com/items?itemName=RahulChalla.texmex): live LaTeX editor for VS Code with 1,200+ users; zero-dependency extension with sub-100ms preview latency on 10K+ line documents. Source: https://github.com/rahul-challa/TexMex
 - [Private Credit Portfolio Engine](https://github.com/rahul-challa/Private-Credit-Portfolio-Engine): Spring Boot and PostgreSQL REST microservices for credit facilities, borrowers and covenants; OAuth2/JWT security; JUnit 5, Mockito and Cucumber tests in CI/CD.
 - [Distributed API Rate Limiter](https://github.com/rahul-challa/Gubernator---Distributed-API-Rate-limiter): Go token-bucket rate limiter handling 100K+ requests/sec over gRPC and REST at sub-millisecond latency; cut API abuse by 99%.
 
