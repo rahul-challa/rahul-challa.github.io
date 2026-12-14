@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-13T15:30:14.595939",
+  "lastUpdated": "2026-12-14T16:50:39.060757",
   "data": {
     "installs": 1252,
-    "version": "0.0.9",
+    "version": "0.1.0",
     "rating": 5.0,
     "ratingCount": 3,
     "publisher": "RahulChalla",
     "displayName": "TexMex",
-    "description": "Live LaTeX preview for VS Code. No LaTeX install required.",
+    "description": "Live LaTeX preview beside your code, with no LaTeX install. Free and compiles on your computer.",
     "extensionId": "RahulChalla.texmex",
     "public": true
   },

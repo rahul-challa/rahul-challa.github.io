@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T15:30:14.295391",
+  "lastUpdated": "2026-12-14T16:50:37.921556",
   "projects": [
     {
       "name": "wild-fire-twin",
@@ -46,7 +46,7 @@
       "image": "assets/images/projects/texmex.svg",
       "stars": 1,
       "language": "TypeScript",
-      "updatedAt": "2026-09-19T00:52:16Z",
+      "updatedAt": "2026-12-13T22:47:37Z",
       "curated": true
     },
     {
@@ -90,6 +90,23 @@
       "language": "Go",
       "updatedAt": "2026-04-17T16:27:17Z",
       "curated": true
+    },
+    {
+      "name": "counter",
+      "displayName": "counter",
+      "description": "A simple counter that works at any window size, with a floating always-on-top mode",
+      "tech": [
+        "HTML"
+      ],
+      "githubUrl": "https://github.com/rahul-challa/counter",
+      "extraLinks": [],
+      "logo": null,
+      "icon": null,
+      "image": null,
+      "stars": 0,
+      "language": "HTML",
+      "updatedAt": "2026-12-13T21:39:23Z",
+      "curated": false
     },
     {
       "name": "collab-docs-demo",
