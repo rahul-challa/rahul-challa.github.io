@@ -135,7 +135,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="css/styles.css?v=13">
+    <link rel="stylesheet" href="css/styles.css?v=14">
 
     <!-- Motion libraries (optional: the page is fully usable if these fail to load) -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
@@ -381,26 +381,6 @@
                          (most AI crawlers) still see the projects. main.js re-renders this from
                          data/projects.json on load, so the live site always shows the synced data. -->
                     <article class="work" data-reveal>
-        <div class="work-demos">
-          <figure>
-            <a class="work-frame work-frame-demo" href="https://rahulchalla.com/wild-fire-twin/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
-              <picture>
-                <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/wildfire-simulate.webp">
-                <img src="assets/images/projects/wildfire-simulate.gif" width="1000" height="562" alt="Starting a simulated fire in Altadena and playing its spread toward Los Angeles as the count of facilities in its path climbs to 88" loading="lazy">
-              </picture>
-            </a>
-            <figcaption class="mono">Simulate a fire and watch what it reaches</figcaption>
-          </figure>
-          <figure>
-            <a class="work-frame work-frame-demo" href="https://rahulchalla.com/wild-fire-twin/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
-              <picture>
-                <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/wildfire-live.webp">
-                <img src="assets/images/projects/wildfire-live.gif" width="1000" height="562" alt="Opening a live heat source in San Bernardino County and extending its projection from 6 to 12 hours" loading="lazy">
-              </picture>
-            </a>
-            <figcaption class="mono">Open a live heat source and look up to 12 hours ahead</figcaption>
-          </figure>
-        </div>
         <div class="work-meta">
           <div>
             <span class="work-sub mono">TypeScript &middot; MapLibre &middot; Spark</span>
@@ -411,6 +391,25 @@
             <span class="tag tag-solid">2026</span>
           </div>
         </div>
+        <div class="work-demos">
+          <a class="work-frame work-frame-demo" href="https://rahulchalla.com/wild-fire-twin/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/wildfire-simulate.webp">
+              <img src="assets/images/projects/wildfire-simulate.gif" width="1000" height="562" alt="Starting a simulated fire in Altadena and playing its spread toward Los Angeles as the count of facilities in its path climbs to 88" loading="lazy">
+            </picture>
+          </a>
+          <a class="work-frame work-frame-demo" href="https://rahulchalla.com/wild-fire-twin/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/wildfire-live.webp">
+              <img src="assets/images/projects/wildfire-live.gif" width="1000" height="562" alt="Opening a live heat source in San Bernardino County and extending its projection from 6 to 12 hours" loading="lazy">
+            </picture>
+          </a>
+          <fieldset class="demo-switch">
+            <legend>Wildfire Twin – Live California Fire Exposure Map demos</legend>
+            <label><input type="radio" name="demo-wild-fire-twin" checked><span>Simulate a fire and watch what it reaches</span></label>
+            <label><input type="radio" name="demo-wild-fire-twin"><span>Open a live heat source and look up to 12 hours ahead</span></label>
+          </fieldset>
+        </div>
         <p class="work-desc">Maps live satellite fire detections across California and projects where the wind could push them, listing the hospitals, schools and fire stations in the path with an estimated arrival time for each. You can also start a simulated fire anywhere in the state. It grew out of a UC Riverside team project, where I built the Spark and Apache Sedona streaming job and cut P95 latency by 91%, to under 19 seconds for 1,000-event bursts.</p>
         <div class="work-links">
           <a href="https://github.com/rahul-challa/wild-fire-twin" target="_blank" rel="noopener noreferrer">Code &#8599;</a>
@@ -418,26 +417,6 @@
         </div>
       </article>
       <article class="work" data-reveal>
-        <div class="work-demos">
-          <figure>
-            <a class="work-frame work-frame-demo" href="https://rahulchalla.com/TexMex/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
-              <picture>
-                <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/texmex-live.webp">
-                <img src="assets/images/projects/texmex-live.gif" width="1000" height="532" alt="Typing an equation in VS Code while the TexMex preview typesets it alongside" loading="lazy">
-              </picture>
-            </a>
-            <figcaption class="mono">Type an equation and see it typeset</figcaption>
-          </figure>
-          <figure>
-            <a class="work-frame work-frame-demo" href="https://rahulchalla.com/TexMex/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
-              <picture>
-                <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/texmex-project.webp">
-                <img src="assets/images/projects/texmex-project.gif" width="1000" height="566" alt="Editing a chapter of a larger document, saving it, then paging and zooming in the preview" loading="lazy">
-              </picture>
-            </a>
-            <figcaption class="mono">Edit one chapter of a larger document</figcaption>
-          </figure>
-        </div>
         <div class="work-meta">
           <div>
             <span class="work-sub mono">TypeScript &middot; VS Code API &middot; Tectonic</span>
@@ -447,6 +426,25 @@
             <span class="tag">TypeScript</span>
             <span class="tag tag-solid">2026</span>
           </div>
+        </div>
+        <div class="work-demos">
+          <a class="work-frame work-frame-demo" href="https://rahulchalla.com/TexMex/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/texmex-live.webp">
+              <img src="assets/images/projects/texmex-live.gif" width="1000" height="532" alt="Typing an equation in VS Code while the TexMex preview typesets it alongside" loading="lazy">
+            </picture>
+          </a>
+          <a class="work-frame work-frame-demo" href="https://rahulchalla.com/TexMex/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/texmex-project.webp">
+              <img src="assets/images/projects/texmex-project.gif" width="1000" height="566" alt="Editing a chapter of a larger document, saving it, then paging and zooming in the preview" loading="lazy">
+            </picture>
+          </a>
+          <fieldset class="demo-switch">
+            <legend>TexMex – Live LaTeX Editor for VS Code demos</legend>
+            <label><input type="radio" name="demo-TexMex" checked><span>Type an equation and see it typeset</span></label>
+            <label><input type="radio" name="demo-TexMex"><span>Edit one chapter of a larger document</span></label>
+          </fieldset>
         </div>
         <div class="work-badges">
           <span class="tag" id="texmex-installs">Installs: &hellip;</span>
@@ -460,9 +458,6 @@
         </div>
       </article>
       <article class="work" data-reveal>
-        <a class="work-frame" href="https://github.com/rahul-challa/Private-Credit-Portfolio-Engine" target="_blank" rel="noopener noreferrer" data-cursor="View &#8599;" aria-label="Private Credit Portfolio Engine on GitHub">
-          <div class="work-img"><img src="assets/images/projects/private-credit.svg" alt="" loading="lazy"></div>
-        </a>
         <div class="work-meta">
           <div>
             <span class="work-sub mono">Java &middot; Spring Boot &middot; PostgreSQL</span>
@@ -473,15 +468,15 @@
             <span class="tag tag-solid">2026</span>
           </div>
         </div>
+        <a class="work-frame" href="https://github.com/rahul-challa/Private-Credit-Portfolio-Engine" target="_blank" rel="noopener noreferrer" data-cursor="View &#8599;" aria-label="Private Credit Portfolio Engine on GitHub">
+          <div class="work-img"><img src="assets/images/projects/private-credit.svg" alt="" loading="lazy"></div>
+        </a>
         <p class="work-desc">Built REST microservices for managing credit facilities, borrowers, and covenants with Spring Boot, PostgreSQL, and Flyway-managed schema migrations. Secured every endpoint with stateless OAuth2/JWT authentication via Spring Security, and ensured business-logic correctness with a layered JUnit 5 & Mockito unit suite plus a Cucumber integration suite wired into CI/CD.</p>
         <div class="work-links">
           <a href="https://github.com/rahul-challa/Private-Credit-Portfolio-Engine" target="_blank" rel="noopener noreferrer">Code &#8599;</a>
         </div>
       </article>
       <article class="work" data-reveal>
-        <a class="work-frame" href="https://github.com/rahul-challa/Gubernator---Distributed-API-Rate-limiter" target="_blank" rel="noopener noreferrer" data-cursor="View &#8599;" aria-label="Distributed API Rate Limiter on GitHub">
-          <div class="work-img"><img src="assets/images/projects/rate-limiter.svg" alt="" loading="lazy"></div>
-        </a>
         <div class="work-meta">
           <div>
             <span class="work-sub mono">Go &middot; gRPC &middot; REST</span>
@@ -492,6 +487,9 @@
             <span class="tag tag-solid">2026</span>
           </div>
         </div>
+        <a class="work-frame" href="https://github.com/rahul-challa/Gubernator---Distributed-API-Rate-limiter" target="_blank" rel="noopener noreferrer" data-cursor="View &#8599;" aria-label="Distributed API Rate Limiter on GitHub">
+          <div class="work-img"><img src="assets/images/projects/rate-limiter.svg" alt="" loading="lazy"></div>
+        </a>
         <p class="work-desc">Secured high-traffic endpoints processing 100K+ requests per second with a distributed Go-based architecture. Cut API abuse by 99% with a highly concurrent Token Bucket algorithm, and sustained sub-millisecond latency by optimizing dual-protocol payload routing for both gRPC and REST.</p>
         <div class="work-links">
           <a href="https://github.com/rahul-challa/Gubernator---Distributed-API-Rate-limiter" target="_blank" rel="noopener noreferrer">Code &#8599;</a>
@@ -695,7 +693,7 @@
         </div>
     </footer>
 
-    <script src="js/main.js?v=10" defer></script>
+    <script src="js/main.js?v=11" defer></script>
     <script src="js/interactions.js?v=8" defer></script>
 </body>
 </html>

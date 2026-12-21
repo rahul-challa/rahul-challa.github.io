@@ -105,17 +105,19 @@ function projectMediaHTML(project) {
           <div class="work-img"><img src="${projectImage(project)}" alt="" loading="lazy"></div>
         </a>`;
     }
+    // The switcher is plain radio buttons and CSS, so it also works in the static copy.
     return `
-        <div class="work-demos">${project.demos.map(d => `
-          <figure>
-            <a class="work-frame work-frame-demo" href="${project.demoUrl || project.githubUrl}" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
-              <picture>
-                <source media="(prefers-reduced-motion: reduce)" srcset="${d.still}">
-                <img src="${d.src}" width="${d.width}" height="${d.height}" alt="${d.alt}" loading="lazy">
-              </picture>
-            </a>
-            <figcaption class="mono">${d.caption}</figcaption>
-          </figure>`).join('')}
+        <div class="work-demos">
+          ${project.demos.map(d => `<a class="work-frame work-frame-demo" href="${project.demoUrl || project.githubUrl}" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="${d.still}">
+              <img src="${d.src}" width="${d.width}" height="${d.height}" alt="${d.alt}" loading="lazy">
+            </picture>
+          </a>`).join('\n          ')}
+          <fieldset class="demo-switch">
+            <legend>${project.displayName} demos</legend>
+            ${project.demos.map((d, i) => `<label><input type="radio" name="demo-${project.name}"${i ? '' : ' checked'}><span>${d.caption}</span></label>`).join('\n            ')}
+          </fieldset>
         </div>`;
 }
 
@@ -137,7 +139,6 @@ function projectCardHTML(project) {
 
     return `
       <article class="work" data-reveal>
-        ${projectMediaHTML(project).trim()}
         <div class="work-meta">
           <div>
             <span class="work-sub mono">${project.tech.slice(0, 3).join(' &middot; ')}</span>
@@ -148,6 +149,7 @@ function projectCardHTML(project) {
             ${year ? `<span class="tag tag-solid">${year}</span>` : ''}
           </div>
         </div>
+        ${projectMediaHTML(project).trim()}
         ${badgesHTML}
         <p class="work-desc">${project.description}</p>
         <div class="work-links">
