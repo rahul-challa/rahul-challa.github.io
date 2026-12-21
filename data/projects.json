@@ -1,26 +1,32 @@
 {
-  "lastUpdated": "2026-12-20T07:35:00.383131",
+  "lastUpdated": "2026-12-20T20:08:35.288074",
   "projects": [
     {
       "name": "wild-fire-twin",
       "displayName": "Wildfire Twin \u2013 Digital Twin Disaster Simulation",
-      "description": "Scaled a live disaster simulation to a sub-30s SLA at 1K concurrent events with a Kafka-to-Spark pipeline. Cut P95 spatial-join latency by 91% across 11.5M building footprints by rewriting Python UDFs to Apache Sedona, and powered a live Streamlit dashboard by indexing geospatial data with Uber's H3 and DuckDB.",
+      "description": "Live map of California wildfire exposure that joins NASA satellite detections with current wind to project which hospitals, schools and fire stations lie in a fire's path, and when. It began as a Kafka-to-Spark pipeline, where replacing Python UDFs with native Apache Sedona SQL cut P95 latency by 91%, to under 19 seconds for 1,000-event bursts.",
       "tech": [
         "Kafka",
         "Spark",
         "Apache Sedona",
-        "Docker",
         "DuckDB",
-        "Streamlit"
+        "TypeScript",
+        "MapLibre"
       ],
       "githubUrl": "https://github.com/rahul-challa/wild-fire-twin",
-      "extraLinks": [],
+      "extraLinks": [
+        {
+          "label": "Live demo",
+          "url": "https://rahulchalla.com/wild-fire-twin/",
+          "icon": "external-link"
+        }
+      ],
       "logo": null,
       "icon": "activity",
       "image": "assets/images/projects/wildfire-twin.svg",
       "stars": 0,
-      "language": "Python",
-      "updatedAt": "2026-06-19T19:37:27Z",
+      "language": null,
+      "updatedAt": "2026-12-21T00:53:03Z",
       "curated": true
     },
     {

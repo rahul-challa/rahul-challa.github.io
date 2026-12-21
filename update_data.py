@@ -262,6 +262,7 @@ def update_leetcode_data():
 # GitHub. Edit this set any time without touching GitHub itself - it's a
 # purely local, git-tracked lever.
 PROJECT_EXCLUDED_REPOS = {
+    'wild-fire-twin-old',  # backup of the pre-fork repo
     'rahul-challa',   # special GitHub profile README repo
     'rahul-challa.github.io',  # this site's own source (formerly 'Portfolio')
     'CS-208',         # coursework
@@ -303,7 +304,8 @@ def update_projects_data():
     projects = []
     for repo in repos_data:
         name = repo['name']
-        if repo.get('fork') or repo.get('archived') or name in PROJECT_EXCLUDED_REPOS:
+        # Forks are skipped unless they have curated copy (wild-fire-twin is a fork of the team repo).
+        if (repo.get('fork') and name not in overrides) or repo.get('archived') or name in PROJECT_EXCLUDED_REPOS:
             continue
 
         override = overrides.get(name, {})
