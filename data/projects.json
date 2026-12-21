@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T21:47:53.471770",
+  "lastUpdated": "2026-12-21T08:22:30.170637",
   "projects": [
     {
       "name": "wild-fire-twin",
@@ -143,7 +143,7 @@
       "demoUrl": "https://rahulchalla.com/agent-trace/",
       "stars": 0,
       "language": "Python",
-      "updatedAt": "2026-12-21T02:47:20Z",
+      "updatedAt": "2026-12-21T02:48:49Z",
       "curated": true
     },
     {
@@ -167,6 +167,25 @@
       "language": "Go",
       "updatedAt": "2026-04-17T16:27:17Z",
       "curated": true
+    },
+    {
+      "name": "schemaagent",
+      "displayName": "schemaagent",
+      "description": "Turn messy CSV, SQL and PDF exports into a PostgreSQL migration, with PII flagged and answers cited to the row. No LLM needed.",
+      "tech": [
+        "Python"
+      ],
+      "githubUrl": "https://github.com/rahul-challa/schemaagent",
+      "extraLinks": [],
+      "logo": null,
+      "icon": null,
+      "image": null,
+      "demos": [],
+      "demoUrl": null,
+      "stars": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-21T03:38:48Z",
+      "curated": false
     },
     {
       "name": "counter",
