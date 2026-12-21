@@ -84,19 +84,46 @@
       }
     ]
   },
-  "Private-Credit-Portfolio-Engine": {
-    "displayName": "Private Credit Portfolio Engine",
-    "description": "Built REST microservices for managing credit facilities, borrowers, and covenants with Spring Boot, PostgreSQL, and Flyway-managed schema migrations. Secured every endpoint with stateless OAuth2/JWT authentication via Spring Security, and ensured business-logic correctness with a layered JUnit 5 & Mockito unit suite plus a Cucumber integration suite wired into CI/CD.",
+  "agent-trace": {
+    "displayName": "AgentTrace – LLM Call Monitoring and Replay",
+    "description": "Logs every OpenAI, Anthropic and vLLM call a multi-agent system makes, with time to first token, cost, tool latency, fallbacks and answers a judge model flags as made up. Failed prompts can be replayed on two models or prompts side by side. Setup is one changed base URL, and in a benchmark with 50 concurrent streams it added about 2 ms to the first token. The live demo is a recorded run of small open models.",
     "tech": [
-      "Java",
-      "Spring Boot",
+      "Python",
+      "FastAPI",
       "PostgreSQL",
       "Docker",
-      "Flyway",
-      "OAuth2/JWT"
+      "asyncio",
+      "GitHub Actions"
     ],
-    "icon": "briefcase",
-    "image": "assets/images/projects/private-credit.svg"
+    "extraLinks": [
+      {
+        "label": "Live demo",
+        "url": "https://rahulchalla.com/agent-trace/",
+        "icon": "external-link"
+      }
+    ],
+    "icon": "activity",
+    "language": "Python",
+    "demoUrl": "https://rahulchalla.com/agent-trace/",
+    "image": "assets/images/projects/agent-trace-replay.webp",
+    "demos": [
+      {
+        "src": "assets/images/projects/agent-trace-failure.gif",
+        "still": "assets/images/projects/agent-trace-failure.webp",
+        "width": 1000,
+        "height": 562,
+        "alt": "Filtering the call log to failures, opening a reply that invented a sleeping bag warranty, and tracing it back through three agents",
+        "caption": "Find a made-up answer and trace it back"
+      },
+      {
+        "src": "assets/images/projects/agent-trace-replay.gif",
+        "still": "assets/images/projects/agent-trace-replay.webp",
+        "width": 1000,
+        "height": 562,
+        "alt": "Comparing the original prompt with a stricter one: flagged answers fall from 3 of 5 to 0 of 5",
+        "caption": "Replay failures with a stricter prompt"
+      }
+    ]
   },
   "Gubernator---Distributed-API-Rate-limiter": {
     "displayName": "Distributed API Rate Limiter",

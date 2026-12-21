@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T20:45:44.091549",
+  "lastUpdated": "2026-12-20T21:47:53.471770",
   "projects": [
     {
       "name": "wild-fire-twin",
@@ -96,31 +96,54 @@
       "demoUrl": "https://rahulchalla.com/TexMex/",
       "stars": 1,
       "language": "TypeScript",
-      "updatedAt": "2026-12-13T22:47:37Z",
+      "updatedAt": "2026-12-21T01:55:38Z",
       "curated": true
     },
     {
-      "name": "Private-Credit-Portfolio-Engine",
-      "displayName": "Private Credit Portfolio Engine",
-      "description": "Built REST microservices for managing credit facilities, borrowers, and covenants with Spring Boot, PostgreSQL, and Flyway-managed schema migrations. Secured every endpoint with stateless OAuth2/JWT authentication via Spring Security, and ensured business-logic correctness with a layered JUnit 5 & Mockito unit suite plus a Cucumber integration suite wired into CI/CD.",
+      "name": "agent-trace",
+      "displayName": "AgentTrace \u2013 LLM Call Monitoring and Replay",
+      "description": "Logs every OpenAI, Anthropic and vLLM call a multi-agent system makes, with time to first token, cost, tool latency, fallbacks and answers a judge model flags as made up. Failed prompts can be replayed on two models or prompts side by side. Setup is one changed base URL, and in a benchmark with 50 concurrent streams it added about 2 ms to the first token. The live demo is a recorded run of small open models.",
       "tech": [
-        "Java",
-        "Spring Boot",
+        "Python",
+        "FastAPI",
         "PostgreSQL",
         "Docker",
-        "Flyway",
-        "OAuth2/JWT"
+        "asyncio",
+        "GitHub Actions"
       ],
-      "githubUrl": "https://github.com/rahul-challa/Private-Credit-Portfolio-Engine",
-      "extraLinks": [],
+      "githubUrl": "https://github.com/rahul-challa/agent-trace",
+      "extraLinks": [
+        {
+          "label": "Live demo",
+          "url": "https://rahulchalla.com/agent-trace/",
+          "icon": "external-link"
+        }
+      ],
       "logo": null,
-      "icon": "briefcase",
-      "image": "assets/images/projects/private-credit.svg",
-      "demos": [],
-      "demoUrl": null,
+      "icon": "activity",
+      "image": "assets/images/projects/agent-trace-replay.webp",
+      "demos": [
+        {
+          "src": "assets/images/projects/agent-trace-failure.gif",
+          "still": "assets/images/projects/agent-trace-failure.webp",
+          "width": 1000,
+          "height": 562,
+          "alt": "Filtering the call log to failures, opening a reply that invented a sleeping bag warranty, and tracing it back through three agents",
+          "caption": "Find a made-up answer and trace it back"
+        },
+        {
+          "src": "assets/images/projects/agent-trace-replay.gif",
+          "still": "assets/images/projects/agent-trace-replay.webp",
+          "width": 1000,
+          "height": 562,
+          "alt": "Comparing the original prompt with a stricter one: flagged answers fall from 3 of 5 to 0 of 5",
+          "caption": "Replay failures with a stricter prompt"
+        }
+      ],
+      "demoUrl": "https://rahulchalla.com/agent-trace/",
       "stars": 0,
-      "language": "Java",
-      "updatedAt": "2026-08-31T21:53:30Z",
+      "language": "Python",
+      "updatedAt": "2026-12-21T02:47:20Z",
       "curated": true
     },
     {
@@ -181,6 +204,25 @@
       "stars": 0,
       "language": "JavaScript",
       "updatedAt": "2026-11-23T17:37:09Z",
+      "curated": false
+    },
+    {
+      "name": "Private-Credit-Portfolio-Engine",
+      "displayName": "Private Credit Portfolio Engine",
+      "description": "No description yet.",
+      "tech": [
+        "Java"
+      ],
+      "githubUrl": "https://github.com/rahul-challa/Private-Credit-Portfolio-Engine",
+      "extraLinks": [],
+      "logo": null,
+      "icon": null,
+      "image": null,
+      "demos": [],
+      "demoUrl": null,
+      "stars": 0,
+      "language": "Java",
+      "updatedAt": "2026-08-31T21:53:30Z",
       "curated": false
     },
     {
