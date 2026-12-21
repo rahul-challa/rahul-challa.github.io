@@ -96,6 +96,29 @@ function projectImage(project) {
     return project.image || `https://picsum.photos/seed/${encodeURIComponent(project.name)}/1200/900`;
 }
 
+// Projects with "demos" show looping recordings, or a still for visitors who
+// prefer reduced motion. Everything else shows its single image.
+function projectMediaHTML(project) {
+    if (!project.demos?.length) {
+        return `
+        <a class="work-frame" href="${project.githubUrl}" target="_blank" rel="noopener noreferrer" data-cursor="View &#8599;" aria-label="${project.displayName} on GitHub">
+          <div class="work-img"><img src="${projectImage(project)}" alt="" loading="lazy"></div>
+        </a>`;
+    }
+    return `
+        <div class="work-demos">${project.demos.map(d => `
+          <figure>
+            <a class="work-frame work-frame-demo" href="${project.demoUrl || project.githubUrl}" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="${d.still}">
+                <img src="${d.src}" width="${d.width}" height="${d.height}" alt="${d.alt}" loading="lazy">
+              </picture>
+            </a>
+            <figcaption class="mono">${d.caption}</figcaption>
+          </figure>`).join('')}
+        </div>`;
+}
+
 function projectCardHTML(project) {
     // shields.io retired its "visual-studio-marketplace" badge type, so these
     // are rendered from our own data/texmex-badges.json instead of an <img>.
@@ -114,9 +137,7 @@ function projectCardHTML(project) {
 
     return `
       <article class="work" data-reveal>
-        <a class="work-frame" href="${project.githubUrl}" target="_blank" rel="noopener noreferrer" data-cursor="View &#8599;" aria-label="${project.displayName} on GitHub">
-          <div class="work-img"><img src="${projectImage(project)}" alt="" loading="lazy"></div>
-        </a>
+        ${projectMediaHTML(project).trim()}
         <div class="work-meta">
           <div>
             <span class="work-sub mono">${project.tech.slice(0, 3).join(' &middot; ')}</span>

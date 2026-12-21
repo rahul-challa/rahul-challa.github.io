@@ -319,8 +319,10 @@ def update_projects_data():
             'logo': override.get('logo'),
             'icon': override.get('icon'),
             'image': override.get('image'),
+            'demos': override.get('demos', []),
+            'demoUrl': override.get('demoUrl'),
             'stars': repo.get('stargazers_count', 0),
-            'language': repo.get('language'),
+            'language': override.get('language') or repo.get('language'),
             'updatedAt': repo.get('pushed_at'),
             'curated': name in overrides,
         })

@@ -72,7 +72,7 @@
           "url": "https://rahulchalla.com/",
           "name": "Rahul Challa | Software Engineer — AI & Backend Systems",
           "isPartOf": { "@id": "https://rahulchalla.com/#website" },
-          "dateModified": "2026-11-25T00:00:00-08:00",
+          "dateModified": "2026-12-20T00:00:00-08:00",
           "mainEntity": { "@id": "https://rahulchalla.com/#person" }
         },
         {
@@ -121,8 +121,8 @@
           "@id": "https://rahulchalla.com/#projects",
           "name": "Selected projects by Rahul Challa",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareSourceCode", "name": "Wildfire Twin – Digital Twin Disaster Simulation", "url": "https://rahulchalla.com/wild-fire-twin/", "codeRepository": "https://github.com/rahul-challa/wild-fire-twin", "programmingLanguage": "Python", "author": { "@id": "https://rahulchalla.com/#person" }, "description": "Live map of California wildfire exposure that joins NASA satellite detections with current wind to project which hospitals, schools and fire stations lie in a fire's path, and when. It began as a Kafka-to-Spark pipeline, where replacing Python UDFs with native Apache Sedona SQL cut P95 latency by 91%, to under 19 seconds for 1,000-event bursts." } },
-            { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "TexMex – Live LaTeX Editor for VS Code", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, macOS, Linux", "url": "https://marketplace.visualstudio.com/items?itemName=RahulChalla.texmex", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "ratingCount": "3", "bestRating": "5", "worstRating": "1" }, "author": { "@id": "https://rahulchalla.com/#person" }, "description": "Zero-dependency VS Code extension with real-time LaTeX preview, used by 1,200+ developers with sub-100ms latency on 10K+ line documents." } },
+            { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareSourceCode", "name": "Wildfire Twin – Live California Fire Exposure Map", "url": "https://rahulchalla.com/wild-fire-twin/", "codeRepository": "https://github.com/rahul-challa/wild-fire-twin", "programmingLanguage": ["TypeScript", "Python"], "author": { "@id": "https://rahulchalla.com/#person" }, "description": "Maps live satellite fire detections across California and projects where the wind could push them, listing the hospitals, schools and fire stations in the path with an estimated arrival time for each. You can also start a simulated fire anywhere in the state. It grew out of a UC Riverside team project, where I built the Spark and Apache Sedona streaming job and cut P95 latency by 91%, to under 19 seconds for 1,000-event bursts." } },
+            { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "TexMex – Live LaTeX Editor for VS Code", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, macOS, Linux", "url": "https://marketplace.visualstudio.com/items?itemName=RahulChalla.texmex", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "ratingCount": "3", "bestRating": "5", "worstRating": "1" }, "author": { "@id": "https://rahulchalla.com/#person" }, "description": "VS Code extension that typesets LaTeX live beside your code, with no LaTeX to install. Compiles locally, supports multi-file projects, and has 1,200+ installs." } },
             { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareSourceCode", "name": "Private Credit Portfolio Engine", "codeRepository": "https://github.com/rahul-challa/Private-Credit-Portfolio-Engine", "programmingLanguage": "Java", "author": { "@id": "https://rahulchalla.com/#person" }, "description": "Spring Boot and PostgreSQL REST microservices for credit facilities, borrowers and covenants, secured with OAuth2/JWT and tested with JUnit 5, Mockito and Cucumber." } },
             { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareSourceCode", "name": "Distributed API Rate Limiter", "codeRepository": "https://github.com/rahul-challa/Gubernator---Distributed-API-Rate-limiter", "programmingLanguage": "Go", "author": { "@id": "https://rahulchalla.com/#person" }, "description": "Distributed Go rate limiter handling 100K+ requests per second with a concurrent token bucket over gRPC and REST at sub-millisecond latency." } }
           ]
@@ -135,7 +135,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="css/styles.css?v=12">
+    <link rel="stylesheet" href="css/styles.css?v=13">
 
     <!-- Motion libraries (optional: the page is fully usable if these fail to load) -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
@@ -283,11 +283,11 @@
                         <h3>Developer Tools</h3>
                     </div>
                     <div class="service-body">
-                        <p>I build tools developers actually use, like TexMex, a zero-dependency LaTeX editor for VS Code with live preview and 1,200+ installs.</p>
+                        <p>I build tools developers actually use, like TexMex, a VS Code extension with live LaTeX preview, nothing else to install and 1,200+ installs.</p>
                         <ol class="service-list">
                             <li><span class="mono">01</span>VS Code extensions, TypeScript</li>
                             <li><span class="mono">02</span>WebSockets &amp; real-time sync</li>
-                            <li><span class="mono">03</span>Sub-100ms on 10K+ line documents</li>
+                            <li><span class="mono">03</span>Local LaTeX compiling, no setup</li>
                         </ol>
                     </div>
                 </article>
@@ -381,32 +381,66 @@
                          (most AI crawlers) still see the projects. main.js re-renders this from
                          data/projects.json on load, so the live site always shows the synced data. -->
                     <article class="work" data-reveal>
-        <a class="work-frame" href="https://github.com/rahul-challa/wild-fire-twin" target="_blank" rel="noopener noreferrer" data-cursor="View &#8599;" aria-label="Wildfire Twin – Digital Twin Disaster Simulation on GitHub">
-          <div class="work-img"><img src="assets/images/projects/wildfire-twin.svg" alt="" loading="lazy"></div>
-        </a>
+        <div class="work-demos">
+          <figure>
+            <a class="work-frame work-frame-demo" href="https://rahulchalla.com/wild-fire-twin/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/wildfire-simulate.webp">
+                <img src="assets/images/projects/wildfire-simulate.gif" width="1000" height="562" alt="Starting a simulated fire in Altadena and playing its spread toward Los Angeles as the count of facilities in its path climbs to 88" loading="lazy">
+              </picture>
+            </a>
+            <figcaption class="mono">Simulate a fire and watch what it reaches</figcaption>
+          </figure>
+          <figure>
+            <a class="work-frame work-frame-demo" href="https://rahulchalla.com/wild-fire-twin/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/wildfire-live.webp">
+                <img src="assets/images/projects/wildfire-live.gif" width="1000" height="562" alt="Opening a live heat source in San Bernardino County and extending its projection from 6 to 12 hours" loading="lazy">
+              </picture>
+            </a>
+            <figcaption class="mono">Open a live heat source and look up to 12 hours ahead</figcaption>
+          </figure>
+        </div>
         <div class="work-meta">
           <div>
-            <span class="work-sub mono">Kafka &middot; Spark &middot; Apache Sedona</span>
-            <h3 class="work-title">Wildfire Twin – Digital Twin Disaster Simulation</h3>
+            <span class="work-sub mono">TypeScript &middot; MapLibre &middot; Spark</span>
+            <h3 class="work-title">Wildfire Twin – Live California Fire Exposure Map</h3>
           </div>
           <div class="work-tags">
-            <span class="tag">Python</span>
+            <span class="tag">TypeScript</span>
             <span class="tag tag-solid">2026</span>
           </div>
         </div>
-        <p class="work-desc">Live map of California wildfire exposure that joins NASA satellite detections with current wind to project which hospitals, schools and fire stations lie in a fire's path, and when. It began as a Kafka-to-Spark pipeline, where replacing Python UDFs with native Apache Sedona SQL cut P95 latency by 91%, to under 19 seconds for 1,000-event bursts.</p>
+        <p class="work-desc">Maps live satellite fire detections across California and projects where the wind could push them, listing the hospitals, schools and fire stations in the path with an estimated arrival time for each. You can also start a simulated fire anywhere in the state. It grew out of a UC Riverside team project, where I built the Spark and Apache Sedona streaming job and cut P95 latency by 91%, to under 19 seconds for 1,000-event bursts.</p>
         <div class="work-links">
           <a href="https://github.com/rahul-challa/wild-fire-twin" target="_blank" rel="noopener noreferrer">Code &#8599;</a>
           <a href="https://rahulchalla.com/wild-fire-twin/" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
         </div>
       </article>
       <article class="work" data-reveal>
-        <a class="work-frame" href="https://github.com/rahul-challa/TexMex" target="_blank" rel="noopener noreferrer" data-cursor="View &#8599;" aria-label="TexMex – Live LaTeX Editor for VS Code on GitHub">
-          <div class="work-img"><img src="assets/images/projects/texmex.svg" alt="" loading="lazy"></div>
-        </a>
+        <div class="work-demos">
+          <figure>
+            <a class="work-frame work-frame-demo" href="https://rahulchalla.com/TexMex/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/texmex-live.webp">
+                <img src="assets/images/projects/texmex-live.gif" width="1000" height="532" alt="Typing an equation in VS Code while the TexMex preview typesets it alongside" loading="lazy">
+              </picture>
+            </a>
+            <figcaption class="mono">Type an equation and see it typeset</figcaption>
+          </figure>
+          <figure>
+            <a class="work-frame work-frame-demo" href="https://rahulchalla.com/TexMex/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+              <picture>
+                <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/texmex-project.webp">
+                <img src="assets/images/projects/texmex-project.gif" width="1000" height="566" alt="Editing a chapter of a larger document, saving it, then paging and zooming in the preview" loading="lazy">
+              </picture>
+            </a>
+            <figcaption class="mono">Edit one chapter of a larger document</figcaption>
+          </figure>
+        </div>
         <div class="work-meta">
           <div>
-            <span class="work-sub mono">TypeScript &middot; Node.js &middot; WebSocket</span>
+            <span class="work-sub mono">TypeScript &middot; VS Code API &middot; Tectonic</span>
             <h3 class="work-title">TexMex – Live LaTeX Editor for VS Code</h3>
           </div>
           <div class="work-tags">
@@ -419,10 +453,10 @@
           <span class="tag" id="texmex-version">Version: &hellip;</span>
           <span class="tag" id="texmex-rating">Rating: &hellip;</span>
         </div>
-        <p class="work-desc">Built a zero-dependency LaTeX extension for VS Code, with 1,200+ installs, that typesets documents live beside the code using an engine it downloads and verifies itself. Achieved sub-100ms latency on 10K+ line documents by embedding pdf.js and optimizing the TypeScript event loop.</p>
+        <p class="work-desc">Typesets LaTeX live beside your code in VS Code, with no LaTeX to install. TexMex downloads and verifies its own engine on first use, compiles on your computer, and keeps your page, zoom and scroll position as the preview updates. It handles whole projects too, including chapters, images, local styles and bibliographies.</p>
         <div class="work-links">
           <a href="https://github.com/rahul-challa/TexMex" target="_blank" rel="noopener noreferrer">Code &#8599;</a>
-          <a href="https://marketplace.visualstudio.com/items?itemName=RahulChalla.texmex" target="_blank" rel="noopener noreferrer">Marketplace &#8599;</a>
+          <a href="https://rahulchalla.com/TexMex/" target="_blank" rel="noopener noreferrer">Website &#8599;</a><a href="https://marketplace.visualstudio.com/items?itemName=RahulChalla.texmex" target="_blank" rel="noopener noreferrer">Marketplace &#8599;</a>
         </div>
       </article>
       <article class="work" data-reveal>
@@ -661,7 +695,7 @@
         </div>
     </footer>
 
-    <script src="js/main.js?v=9" defer></script>
+    <script src="js/main.js?v=10" defer></script>
     <script src="js/interactions.js?v=8" defer></script>
 </body>
 </html>

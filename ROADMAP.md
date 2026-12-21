@@ -49,7 +49,7 @@ These are built into the site and switch on as soon as the key or account exists
 ## Maintenance notes
 
 - **Cache busting**: after changing `css/styles.css` or a JS file, bump its `?v=` number in `index.html` (and the stylesheet's in `404.html`), or returning visitors may get the old file.
-- **Featured projects**: edit `data/project-overrides.json` (order, copy, tech tags, `image`). The nightly GitHub Action rebuilds `data/projects.json` from it.
+- **Featured projects**: edit `data/project-overrides.json` (order, copy, tech tags, `image`, or `demos` for looping recordings with a still for reduced motion). The nightly GitHub Action rebuilds `data/projects.json` from it.
 - **Static project cards**: `index.html` has a hard-coded copy of the featured cards so crawlers that don't run JavaScript still see them; `main.js` replaces it on load. After changing the overrides, regenerate that block so it doesn't drift.
 - **Project illustrations**: `python tools/make_project_art.py` (run from the repo root) rewrites `assets/images/projects/*.svg`.
 - **Share image and icons**: `python tools/make_seo_images.py` rewrites `og-image.jpg`, the icons and `favicon.ico`. It uses Windows system fonts.

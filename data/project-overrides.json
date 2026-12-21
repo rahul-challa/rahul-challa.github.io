@@ -1,14 +1,14 @@
 {
   "wild-fire-twin": {
-    "displayName": "Wildfire Twin – Digital Twin Disaster Simulation",
-    "description": "Live map of California wildfire exposure that joins NASA satellite detections with current wind to project which hospitals, schools and fire stations lie in a fire's path, and when. It began as a Kafka-to-Spark pipeline, where replacing Python UDFs with native Apache Sedona SQL cut P95 latency by 91%, to under 19 seconds for 1,000-event bursts.",
+    "displayName": "Wildfire Twin – Live California Fire Exposure Map",
+    "description": "Maps live satellite fire detections across California and projects where the wind could push them, listing the hospitals, schools and fire stations in the path with an estimated arrival time for each. You can also start a simulated fire anywhere in the state. It grew out of a UC Riverside team project, where I built the Spark and Apache Sedona streaming job and cut P95 latency by 91%, to under 19 seconds for 1,000-event bursts.",
     "tech": [
-      "Kafka",
+      "TypeScript",
+      "MapLibre",
       "Spark",
       "Apache Sedona",
-      "DuckDB",
-      "TypeScript",
-      "MapLibre"
+      "Kafka",
+      "DuckDB"
     ],
     "extraLinks": [
       {
@@ -18,18 +18,44 @@
       }
     ],
     "icon": "activity",
-    "image": "assets/images/projects/wildfire-twin.svg"
+    "language": "TypeScript",
+    "demoUrl": "https://rahulchalla.com/wild-fire-twin/",
+    "image": "assets/images/projects/wildfire-twin.svg",
+    "demos": [
+      {
+        "src": "assets/images/projects/wildfire-simulate.gif",
+        "still": "assets/images/projects/wildfire-simulate.webp",
+        "width": 1000,
+        "height": 562,
+        "alt": "Starting a simulated fire in Altadena and playing its spread toward Los Angeles as the count of facilities in its path climbs to 88",
+        "caption": "Simulate a fire and watch what it reaches"
+      },
+      {
+        "src": "assets/images/projects/wildfire-live.gif",
+        "still": "assets/images/projects/wildfire-live.webp",
+        "width": 1000,
+        "height": 562,
+        "alt": "Opening a live heat source in San Bernardino County and extending its projection from 6 to 12 hours",
+        "caption": "Open a live heat source and look up to 12 hours ahead"
+      }
+    ]
   },
   "TexMex": {
     "displayName": "TexMex – Live LaTeX Editor for VS Code",
-    "description": "Built a zero-dependency LaTeX extension for VS Code, with 1,200+ installs, that typesets documents live beside the code using an engine it downloads and verifies itself. Achieved sub-100ms latency on 10K+ line documents by embedding pdf.js and optimizing the TypeScript event loop.",
+    "description": "Typesets LaTeX live beside your code in VS Code, with no LaTeX to install. TexMex downloads and verifies its own engine on first use, compiles on your computer, and keeps your page, zoom and scroll position as the preview updates. It handles whole projects too, including chapters, images, local styles and bibliographies.",
     "tech": [
       "TypeScript",
-      "Node.js",
-      "WebSocket",
-      "VS Code API"
+      "VS Code API",
+      "Tectonic",
+      "PDF.js",
+      "Node.js"
     ],
     "extraLinks": [
+      {
+        "label": "Website",
+        "url": "https://rahulchalla.com/TexMex/",
+        "icon": "external-link"
+      },
       {
         "label": "Marketplace",
         "url": "https://marketplace.visualstudio.com/items?itemName=RahulChalla.texmex",
@@ -37,7 +63,26 @@
       }
     ],
     "logo": "assets/images/TexMex.png",
-    "image": "assets/images/projects/texmex.svg"
+    "demoUrl": "https://rahulchalla.com/TexMex/",
+    "image": "assets/images/projects/texmex.svg",
+    "demos": [
+      {
+        "src": "assets/images/projects/texmex-live.gif",
+        "still": "assets/images/projects/texmex-live.webp",
+        "width": 1000,
+        "height": 532,
+        "alt": "Typing an equation in VS Code while the TexMex preview typesets it alongside",
+        "caption": "Type an equation and see it typeset"
+      },
+      {
+        "src": "assets/images/projects/texmex-project.gif",
+        "still": "assets/images/projects/texmex-project.webp",
+        "width": 1000,
+        "height": 566,
+        "alt": "Editing a chapter of a larger document, saving it, then paging and zooming in the preview",
+        "caption": "Edit one chapter of a larger document"
+      }
+    ]
   },
   "Private-Credit-Portfolio-Engine": {
     "displayName": "Private Credit Portfolio Engine",
