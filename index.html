@@ -72,7 +72,7 @@
           "url": "https://rahulchalla.com/",
           "name": "Rahul Challa | Software Engineer — AI & Backend Systems",
           "isPartOf": { "@id": "https://rahulchalla.com/#website" },
-          "dateModified": "2026-12-20T19:00:00-08:00",
+          "dateModified": "2026-12-22T06:00:00-08:00",
           "mainEntity": { "@id": "https://rahulchalla.com/#person" }
         },
         {
@@ -106,7 +106,7 @@
             "Software Engineering", "Backend Development", "Artificial Intelligence", "Machine Learning",
             "Large Language Models", "LLM Inference Optimization", "Reinforcement Learning", "Distributed Systems",
             "Data Pipelines", "Apache Kafka", "Apache Spark", "Python", "Java", "Go", "TypeScript", "C++",
-            "Spring Boot", "FastAPI", "PostgreSQL", "Docker", "AWS", "Developer Tools"
+            "Spring Boot", "FastAPI", "React", "gRPC", "Raft Consensus", "PostgreSQL", "Docker", "AWS", "Developer Tools"
           ],
           "sameAs": [
             "https://www.linkedin.com/in/rahulchalla13/",
@@ -121,10 +121,11 @@
           "@id": "https://rahulchalla.com/#projects",
           "name": "Selected projects by Rahul Challa",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareSourceCode", "name": "Wildfire Twin – Live California Fire Exposure Map", "url": "https://rahulchalla.com/wild-fire-twin/", "codeRepository": "https://github.com/rahul-challa/wild-fire-twin", "programmingLanguage": ["TypeScript", "Python"], "author": { "@id": "https://rahulchalla.com/#person" }, "description": "Maps live satellite fire detections across California and projects where the wind could push them, listing the hospitals, schools and fire stations in the path with an estimated arrival time for each. You can also start a simulated fire anywhere in the state. It grew out of a UC Riverside team project, where I built the Spark and Apache Sedona streaming job and cut P95 latency by 91%, to under 19 seconds for 1,000-event bursts." } },
-            { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "TexMex – Live LaTeX Editor for VS Code", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, macOS, Linux", "url": "https://marketplace.visualstudio.com/items?itemName=RahulChalla.texmex", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "ratingCount": "3", "bestRating": "5", "worstRating": "1" }, "author": { "@id": "https://rahulchalla.com/#person" }, "description": "VS Code extension that typesets LaTeX live beside your code, with no LaTeX to install. Compiles locally, supports multi-file projects, and has 1,200+ installs." } },
-            { "@type": "ListItem", "position": 3, "item": {"@type": "SoftwareSourceCode", "name": "AgentTrace – LLM Call Monitoring and Replay", "url": "https://rahulchalla.com/agent-trace/", "codeRepository": "https://github.com/rahul-challa/agent-trace", "programmingLanguage": "Python", "author": {"@id": "https://rahulchalla.com/#person"}, "description": "Logs every OpenAI, Anthropic and vLLM call a multi-agent system makes, with time to first token, cost, tool latency, fallbacks and answers a judge model flags as made up. Failed prompts can be replayed on two models or prompts side by side. Setup is one changed base URL, and in a benchmark with 50 concurrent streams it added about 2 ms to the first token. The live demo is a recorded run of small open models."} },
-            { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareSourceCode", "name": "Distributed API Rate Limiter", "codeRepository": "https://github.com/rahul-challa/Gubernator---Distributed-API-Rate-limiter", "programmingLanguage": "Go", "author": { "@id": "https://rahulchalla.com/#person" }, "description": "Distributed Go rate limiter handling 100K+ requests per second with a concurrent token bucket over gRPC and REST at sub-millisecond latency." } }
+            {"@type": "ListItem", "position": 1, "item": {"@type": "SoftwareSourceCode", "name": "SchemaAgent – Messy Files to PostgreSQL Migrations", "url": "https://rahulchalla.com/schemaagent/", "codeRepository": "https://github.com/rahul-challa/schemaagent", "programmingLanguage": ["Python", "TypeScript"], "author": {"@id": "https://rahulchalla.com/#person"}, "description": "Turns messy CSV, SQL and PDF files into PostgreSQL migrations. A rules engine masks the personal data it detects and flags 20+ data-quality issues at 27,000+ rows per second. Hybrid full-text and vector search answers questions about the data and cites the exact row or PDF page, all in under 300 MB of RAM."}},
+            {"@type": "ListItem", "position": 2, "item": {"@type": "SoftwareSourceCode", "name": "Wildfire Twin – Live California Fire Exposure Map", "url": "https://rahulchalla.com/wild-fire-twin/", "codeRepository": "https://github.com/rahul-challa/wild-fire-twin", "programmingLanguage": ["TypeScript", "Python"], "author": {"@id": "https://rahulchalla.com/#person"}, "description": "Maps live satellite fire detections across California and projects where the wind could push them, checking 31,000+ hospitals, schools and fire stations and listing those in the path with an estimated arrival time for each. You can also start a simulated fire anywhere in the state. It grew out of a UC Riverside team project, where I built the Spark and Apache Sedona streaming job and cut P95 latency by 91%, to under 19 seconds for 1,000-event bursts."}},
+            {"@type": "ListItem", "position": 3, "item": {"@type": "SoftwareSourceCode", "name": "AgentTrace – LLM Call Monitoring and Replay", "url": "https://rahulchalla.com/agent-trace/", "codeRepository": "https://github.com/rahul-challa/agent-trace", "programmingLanguage": "Python", "author": {"@id": "https://rahulchalla.com/#person"}, "description": "Logs every OpenAI, Anthropic and vLLM call a multi-agent system makes, with time to first token, cost, tool latency, fallbacks and answers a judge model flags as made up. Failed prompts can be replayed on two models or prompts side by side. Setup is one changed base URL, and in a benchmark with 50 concurrent streams it added about 2 ms to the first token. Streaming, fallback and replay are covered by 54 automated tests. The live demo is a recorded run of small open models."}},
+            {"@type": "ListItem", "position": 4, "item": {"@type": "SoftwareApplication", "name": "TexMex – Live LaTeX Editor for VS Code", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, macOS, Linux", "url": "https://marketplace.visualstudio.com/items?itemName=RahulChalla.texmex", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "ratingCount": "3", "bestRating": "5", "worstRating": "1"}, "author": {"@id": "https://rahulchalla.com/#person"}, "description": "VS Code extension that typesets LaTeX live beside your code, with no LaTeX to install. Compiles locally, supports multi-file projects, and has 1,200+ installs."}},
+            {"@type": "ListItem", "position": 5, "item": {"@type": "SoftwareSourceCode", "name": "Raft KV Store – Fault-Tolerant Key-Value Store", "url": "https://rahulchalla.com/Raft-KV-Store/", "codeRepository": "https://github.com/rahul-challa/Raft-KV-Store", "programmingLanguage": "Go", "author": {"@id": "https://rahulchalla.com/#person"}, "description": "A distributed key-value store in Go with Raft consensus written from scratch. A 5-node cluster recovers from a leader crash in a median 172 ms, and randomized fault tests kept 79,000+ operations consistent through 229 node crashes and 196 network cuts. The live demo is the same Go code compiled to WebAssembly, so you can crash the leader yourself in the browser."}}
           ]
         }
       ]
@@ -242,7 +243,7 @@
                         <ol class="service-list">
                             <li><span class="mono">01</span>LLM routing &amp; inference optimization (TTFT)</li>
                             <li><span class="mono">02</span>Reinforcement learning &amp; zero-shot classification</li>
-                            <li><span class="mono">03</span>Human-in-the-loop evaluation &amp; data QA</li>
+                            <li><span class="mono">03</span>Automated data QA &amp; robot evaluation</li>
                         </ol>
                     </div>
                 </article>
@@ -255,7 +256,7 @@
                     <div class="service-body">
                         <p>From REST microservices to LLM-serving APIs, I design and ship backend services with clean APIs, solid tests and CI/CD baked in.</p>
                         <ol class="service-list">
-                            <li><span class="mono">01</span>Python, Java, Go, TypeScript</li>
+                            <li><span class="mono">01</span>Python, Java, Go, TypeScript, SQL</li>
                             <li><span class="mono">02</span>Flask, FastAPI, Spring Boot, gRPC</li>
                             <li><span class="mono">03</span>PostgreSQL, Redis, Docker, AWS</li>
                         </ol>
@@ -268,7 +269,7 @@
                         <h3>Performance &amp; Systems</h3>
                     </div>
                     <div class="service-body">
-                        <p>I profile, measure and tune, from CPU microarchitecture (IPC, CPI, cache behaviour) to streaming pipelines and services handling 100K+ requests per second.</p>
+                        <p>I profile, measure and tune, from CPU microarchitecture (IPC, CPI, cache behaviour) to streaming pipelines and a Raft cluster that recovers from leader crashes in a median 172 ms.</p>
                         <ol class="service-list">
                             <li><span class="mono">01</span>Cross-platform profiling across 30 workloads</li>
                             <li><span class="mono">02</span>Kafka, Spark &amp; Apache Sedona pipelines</li>
@@ -308,12 +309,13 @@
                 <article class="xp" data-reveal>
                     <span class="xp-num mono">(01)</span>
                     <div class="xp-main">
-                        <h3>Robotics Data Engineer</h3>
+                        <h3>Robotics Data Engineer, Physical AI</h3>
                         <p class="xp-org mono">Google DeepMind &middot; Contract via Adecco</p>
                         <ul class="xp-points">
-                            <li>Cut manual QA overhead by 15% by building and testing internal operator scripts, UI workflows and telemetry tools.</li>
-                            <li>Reduced downtime by 15% by debugging terminal-level faults, process bottlenecks and sensor issues via log analysis.</li>
-                            <li>Sustained a 95% data yield across training pipelines with automated session validation and anomaly detection.</li>
+                            <li>Deployed an ML model that auto-flags bad robot data before human QA, sustaining a 95% data yield across pipelines.</li>
+                            <li>Replaced manual pre-shift robot inspections with Python automation for daily component and calibration checks.</li>
+                            <li>Shipped an internal tool operators use to automate QA and robot evaluation runs, raising throughput by 8%.</li>
+                            <li>Built automated log analysis to pinpoint terminal faults and sensor failures, reducing robot downtime by 10%.</li>
                         </ul>
                     </div>
                     <span class="xp-date mono">Nov 2026 &mdash; Now</span>
@@ -324,10 +326,10 @@
                         <h3>Software Engineer, AI &amp; Backend</h3>
                         <p class="xp-org mono">Saayam for All</p>
                         <ul class="xp-points">
-                            <li>Achieved sub-second latency at 630+ tokens/sec by engineering a Flask backend to route multiple LLMs.</li>
-                            <li>Reached sub-500ms latency for a P1 platform search by deploying a schema-agnostic PostgreSQL index.</li>
-                            <li>Reduced inference delays by 94% with a telemetry pipeline benchmarking TTFT and token efficiency.</li>
-                            <li>Automated semantic prompt routing with a zero-shot classification model that predicts categories.</li>
+                            <li>Shipped the MVP multi-LLM backend at 630+ tokens/sec by engineering a Flask routing service.</li>
+                            <li>Delivered sub-500ms search latency for a P1 platform feature by deploying a schema-agnostic PostgreSQL index.</li>
+                            <li>Cut inference delays by 20% across MVP workflows with a telemetry pipeline benchmarking TTFT and token efficiency.</li>
+                            <li>Automated live user query routing by deploying a zero-shot classification model for prompt categorization.</li>
                         </ul>
                     </div>
                     <span class="xp-date mono">Aug 2026 &mdash; Nov 2026</span>
@@ -335,12 +337,12 @@
                 <article class="xp" data-reveal>
                     <span class="xp-num mono">(03)</span>
                     <div class="xp-main">
-                        <h3>Graduate Researcher</h3>
+                        <h3>Student Assistant, ML Research</h3>
                         <p class="xp-org mono">UC Riverside &middot; Autotuning Framework</p>
                         <ul class="xp-points">
-                            <li>Achieved 90% parameter-matching accuracy for unknown CPUs with a sequential reinforcement-learning model.</li>
-                            <li>Optimized convergence to under 0.5% of a 500M+ configuration space by evaluating IPC, CPI and cache-level metrics.</li>
-                            <li>Reduced prediction error to within 5% of ground truth with a cross-platform profiler across 30 workloads.</li>
+                            <li>Achieved 90% parameter-matching accuracy on unseen CPUs by engineering a sequential reinforcement-learning model.</li>
+                            <li>Narrowed search convergence to under 0.5% of 500M+ configs by evaluating live IPC, CPI and cache metrics.</li>
+                            <li>Reduced performance prediction error to within 5% of ground truth with a cross-platform profiler across 30 workloads.</li>
                         </ul>
                     </div>
                     <span class="xp-date mono">Jul 2025 &mdash; Mar 2026</span>
@@ -348,12 +350,12 @@
                 <article class="xp" data-reveal>
                     <span class="xp-num mono">(04)</span>
                     <div class="xp-main">
-                        <h3>Undergraduate Researcher</h3>
+                        <h3>Undergraduate Research Assistant</h3>
                         <p class="xp-org mono">SOA University &middot; ASL Translation System</p>
                         <ul class="xp-points">
-                            <li>Achieved 98% real-time accuracy with an ensemble Random Forest classifier on spatial coordinate arrays.</li>
-                            <li>Improved reliability by 95% over static ROI baselines with an OpenCV pipeline tracking 21 hand landmarks.</li>
-                            <li>Delivered sub-500ms latency with &lt;5% error by processing lightweight serialized arrays instead of raw frames.</li>
+                            <li>Achieved 98% real-time classification accuracy by training an ensemble Random Forest on spatial coordinates.</li>
+                            <li>Boosted tracking reliability by 95% over static baselines with an OpenCV pipeline tracking 21 hand landmarks.</li>
+                            <li>Delivered sub-500ms inference with &lt;5% error by streaming serialized coordinate arrays instead of raw image frames.</li>
                         </ul>
                     </div>
                     <span class="xp-date mono">Feb 2024 &mdash; Jun 2024</span>
@@ -374,13 +376,33 @@
             <div class="works">
                 <div class="works-counter" aria-hidden="true">
                     <span>0</span>
-                    <span class="works-digit"><span class="works-digit-col" id="works-digits"><span>1</span><span>2</span><span>3</span><span>4</span></span></span>
+                    <span class="works-digit"><span class="works-digit-col" id="works-digits"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></span></span>
                 </div>
                 <div class="works-list" id="featured-projects">
                     <!-- Static copy of the featured cards so crawlers that don't run JavaScript
                          (most AI crawlers) still see the projects. main.js re-renders this from
                          data/projects.json on load, so the live site always shows the synced data. -->
                     <article class="work" data-reveal>
+        <div class="work-meta">
+          <div>
+            <span class="work-sub mono">Python &middot; FastAPI &middot; PostgreSQL</span>
+            <h3 class="work-title">SchemaAgent – Messy Files to PostgreSQL Migrations</h3>
+          </div>
+          <div class="work-tags">
+            <span class="tag">Python</span>
+            <span class="tag tag-solid">2026</span>
+          </div>
+        </div>
+        <a class="work-frame" href="https://github.com/rahul-challa/schemaagent" target="_blank" rel="noopener noreferrer" data-cursor="View &#8599;" aria-label="SchemaAgent – Messy Files to PostgreSQL Migrations on GitHub">
+          <div class="work-img"><img src="assets/images/projects/schemaagent.webp" alt="" loading="lazy"></div>
+        </a>
+        <p class="work-desc">Turns messy CSV, SQL and PDF files into PostgreSQL migrations. A rules engine masks the personal data it detects and flags 20+ data-quality issues at 27,000+ rows per second. Hybrid full-text and vector search answers questions about the data and cites the exact row or PDF page, all in under 300 MB of RAM.</p>
+        <div class="work-links">
+          <a href="https://github.com/rahul-challa/schemaagent" target="_blank" rel="noopener noreferrer">Code &#8599;</a>
+          <a href="https://rahulchalla.com/schemaagent/" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
+        </div>
+      </article>
+      <article class="work" data-reveal>
         <div class="work-meta">
           <div>
             <span class="work-sub mono">TypeScript &middot; MapLibre &middot; Spark</span>
@@ -410,10 +432,46 @@
             <label><input type="radio" name="demo-wild-fire-twin"><span>Open a live heat source and look up to 12 hours ahead</span></label>
           </fieldset>
         </div>
-        <p class="work-desc">Maps live satellite fire detections across California and projects where the wind could push them, listing the hospitals, schools and fire stations in the path with an estimated arrival time for each. You can also start a simulated fire anywhere in the state. It grew out of a UC Riverside team project, where I built the Spark and Apache Sedona streaming job and cut P95 latency by 91%, to under 19 seconds for 1,000-event bursts.</p>
+        <p class="work-desc">Maps live satellite fire detections across California and projects where the wind could push them, checking 31,000+ hospitals, schools and fire stations and listing those in the path with an estimated arrival time for each. You can also start a simulated fire anywhere in the state. It grew out of a UC Riverside team project, where I built the Spark and Apache Sedona streaming job and cut P95 latency by 91%, to under 19 seconds for 1,000-event bursts.</p>
         <div class="work-links">
           <a href="https://github.com/rahul-challa/wild-fire-twin" target="_blank" rel="noopener noreferrer">Code &#8599;</a>
           <a href="https://rahulchalla.com/wild-fire-twin/" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
+        </div>
+      </article>
+      <article class="work" data-reveal>
+        <div class="work-meta">
+          <div>
+            <span class="work-sub mono">Python &middot; FastAPI &middot; PostgreSQL</span>
+            <h3 class="work-title">AgentTrace – LLM Call Monitoring and Replay</h3>
+          </div>
+          <div class="work-tags">
+            <span class="tag">Python</span>
+            <span class="tag tag-solid">2026</span>
+          </div>
+        </div>
+        <div class="work-demos">
+          <a class="work-frame work-frame-demo" href="https://rahulchalla.com/agent-trace/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/agent-trace-failure.webp">
+              <img src="assets/images/projects/agent-trace-failure.gif" width="1000" height="562" alt="Filtering the call log to failures, opening a reply that invented a sleeping bag warranty, and tracing it back through three agents" loading="lazy">
+            </picture>
+          </a>
+          <a class="work-frame work-frame-demo" href="https://rahulchalla.com/agent-trace/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/agent-trace-replay.webp">
+              <img src="assets/images/projects/agent-trace-replay.gif" width="1000" height="562" alt="Comparing the original prompt with a stricter one: flagged answers fall from 3 of 5 to 0 of 5" loading="lazy">
+            </picture>
+          </a>
+          <fieldset class="demo-switch">
+            <legend>AgentTrace – LLM Call Monitoring and Replay demos</legend>
+            <label><input type="radio" name="demo-agent-trace" checked><span>Find a made-up answer and trace it back</span></label>
+            <label><input type="radio" name="demo-agent-trace"><span>Replay failures with a stricter prompt</span></label>
+          </fieldset>
+        </div>
+        <p class="work-desc">Logs every OpenAI, Anthropic and vLLM call a multi-agent system makes, with time to first token, cost, tool latency, fallbacks and answers a judge model flags as made up. Failed prompts can be replayed on two models or prompts side by side. Setup is one changed base URL, and in a benchmark with 50 concurrent streams it added about 2 ms to the first token. Streaming, fallback and replay are covered by 54 automated tests. The live demo is a recorded run of small open models.</p>
+        <div class="work-links">
+          <a href="https://github.com/rahul-challa/agent-trace" target="_blank" rel="noopener noreferrer">Code &#8599;</a>
+          <a href="https://rahulchalla.com/agent-trace/" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
         </div>
       </article>
       <article class="work" data-reveal>
@@ -451,7 +509,7 @@
           <span class="tag" id="texmex-version">Version: &hellip;</span>
           <span class="tag" id="texmex-rating">Rating: &hellip;</span>
         </div>
-        <p class="work-desc">Typesets LaTeX live beside your code in VS Code, with no LaTeX to install. TexMex downloads and verifies its own engine on first use, compiles on your computer, and keeps your page, zoom and scroll position as the preview updates. It handles whole projects too, including chapters, images, local styles and bibliographies.</p>
+        <p class="work-desc">Typesets LaTeX live beside your code in VS Code, with no LaTeX to install. TexMex downloads and verifies its own engine on first use, compiles on your computer, and keeps your page, zoom and scroll position as the preview updates. It handles whole projects too, including chapters, images, local styles and bibliographies. 1,200+ installs so far, with a 5.0 rating.</p>
         <div class="work-links">
           <a href="https://github.com/rahul-challa/TexMex" target="_blank" rel="noopener noreferrer">Code &#8599;</a>
           <a href="https://rahulchalla.com/TexMex/" target="_blank" rel="noopener noreferrer">Website &#8599;</a><a href="https://marketplace.visualstudio.com/items?itemName=RahulChalla.texmex" target="_blank" rel="noopener noreferrer">Marketplace &#8599;</a>
@@ -460,56 +518,21 @@
       <article class="work" data-reveal>
         <div class="work-meta">
           <div>
-            <span class="work-sub mono">Python &middot; FastAPI &middot; PostgreSQL</span>
-            <h3 class="work-title">AgentTrace – LLM Call Monitoring and Replay</h3>
-          </div>
-          <div class="work-tags">
-            <span class="tag">Python</span>
-            <span class="tag tag-solid">2026</span>
-          </div>
-        </div>
-        <div class="work-demos">
-          <a class="work-frame work-frame-demo" href="https://rahulchalla.com/agent-trace/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
-            <picture>
-              <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/agent-trace-failure.webp">
-              <img src="assets/images/projects/agent-trace-failure.gif" width="1000" height="562" alt="Filtering the call log to failures, opening a reply that invented a sleeping bag warranty, and tracing it back through three agents" loading="lazy">
-            </picture>
-          </a>
-          <a class="work-frame work-frame-demo" href="https://rahulchalla.com/agent-trace/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
-            <picture>
-              <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/agent-trace-replay.webp">
-              <img src="assets/images/projects/agent-trace-replay.gif" width="1000" height="562" alt="Comparing the original prompt with a stricter one: flagged answers fall from 3 of 5 to 0 of 5" loading="lazy">
-            </picture>
-          </a>
-          <fieldset class="demo-switch">
-            <legend>AgentTrace – LLM Call Monitoring and Replay demos</legend>
-            <label><input type="radio" name="demo-agent-trace" checked><span>Find a made-up answer and trace it back</span></label>
-            <label><input type="radio" name="demo-agent-trace"><span>Replay failures with a stricter prompt</span></label>
-          </fieldset>
-        </div>
-        <p class="work-desc">Logs every OpenAI, Anthropic and vLLM call a multi-agent system makes, with time to first token, cost, tool latency, fallbacks and answers a judge model flags as made up. Failed prompts can be replayed on two models or prompts side by side. Setup is one changed base URL, and in a benchmark with 50 concurrent streams it added about 2 ms to the first token. The live demo is a recorded run of small open models.</p>
-        <div class="work-links">
-          <a href="https://github.com/rahul-challa/agent-trace" target="_blank" rel="noopener noreferrer">Code &#8599;</a>
-          <a href="https://rahulchalla.com/agent-trace/" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
-        </div>
-      </article>
-      <article class="work" data-reveal>
-        <div class="work-meta">
-          <div>
-            <span class="work-sub mono">Go &middot; gRPC &middot; REST</span>
-            <h3 class="work-title">Distributed API Rate Limiter</h3>
+            <span class="work-sub mono">Go &middot; gRPC &middot; WebAssembly</span>
+            <h3 class="work-title">Raft KV Store – Fault-Tolerant Key-Value Store</h3>
           </div>
           <div class="work-tags">
             <span class="tag">Go</span>
             <span class="tag tag-solid">2026</span>
           </div>
         </div>
-        <a class="work-frame" href="https://github.com/rahul-challa/Gubernator---Distributed-API-Rate-limiter" target="_blank" rel="noopener noreferrer" data-cursor="View &#8599;" aria-label="Distributed API Rate Limiter on GitHub">
-          <div class="work-img"><img src="assets/images/projects/rate-limiter.svg" alt="" loading="lazy"></div>
+        <a class="work-frame" href="https://github.com/rahul-challa/Raft-KV-Store" target="_blank" rel="noopener noreferrer" data-cursor="View &#8599;" aria-label="Raft KV Store – Fault-Tolerant Key-Value Store on GitHub">
+          <div class="work-img"><img src="assets/images/projects/raft-kv-store.webp" alt="" loading="lazy"></div>
         </a>
-        <p class="work-desc">Secured high-traffic endpoints processing 100K+ requests per second with a distributed Go-based architecture. Cut API abuse by 99% with a highly concurrent Token Bucket algorithm, and sustained sub-millisecond latency by optimizing dual-protocol payload routing for both gRPC and REST.</p>
+        <p class="work-desc">A distributed key-value store in Go with Raft consensus written from scratch. A 5-node cluster recovers from a leader crash in a median 172 ms, and randomized fault tests kept 79,000+ operations consistent through 229 node crashes and 196 network cuts. The live demo is the same Go code compiled to WebAssembly, so you can crash the leader yourself in the browser.</p>
         <div class="work-links">
-          <a href="https://github.com/rahul-challa/Gubernator---Distributed-API-Rate-limiter" target="_blank" rel="noopener noreferrer">Code &#8599;</a>
+          <a href="https://github.com/rahul-challa/Raft-KV-Store" target="_blank" rel="noopener noreferrer">Code &#8599;</a>
+          <a href="https://rahulchalla.com/Raft-KV-Store/" target="_blank" rel="noopener noreferrer">Live demo &#8599;</a>
         </div>
       </article>
                 </div>
@@ -589,31 +612,33 @@
                     <div class="skill-col" data-reveal>
                         <h4 class="mono">AI / ML &amp; Evaluation</h4>
                         <ul>
-                            <li data-roll>LLM Routing</li><li data-roll>Inference Optimization</li><li data-roll>Reinforcement Learning</li><li data-roll>Zero-Shot Classification</li><li data-roll>Human-in-the-Loop</li><li data-roll>PyTorch</li><li data-roll>Scikit-learn</li><li data-roll>OpenCV</li>
+                            <li data-roll>LLM Routing</li><li data-roll>Inference Optimization</li><li data-roll>Reinforcement Learning</li><li data-roll>Zero-Shot Classification</li><li data-roll>Human-in-the-Loop</li><li data-roll>PyTorch</li><li data-roll>Scikit-learn</li><li data-roll>OpenCV</li><li data-roll>ONNX Runtime</li><li data-roll>LLM APIs (OpenAI, Anthropic)</li><li data-roll>Hybrid Search</li>
                         </ul>
                     </div>
                     <div class="skill-col" data-reveal>
                         <h4 class="mono">Languages</h4>
                         <ul>
-                            <li data-roll>Python</li><li data-roll>C++</li><li data-roll>TypeScript</li><li data-roll>Java</li><li data-roll>Go</li><li data-roll>SQL</li>
+                            <li data-roll>Python</li><li data-roll>C++</li><li data-roll>TypeScript</li><li data-roll>JavaScript</li><li data-roll>Java</li><li data-roll>Go</li><li data-roll>SQL</li>
                         </ul>
                     </div>
                     <div class="skill-col" data-reveal>
                         <h4 class="mono">Frameworks</h4>
                         <ul>
-                            <li data-roll>FastAPI</li><li data-roll>Flask</li><li data-roll>Node.js</li><li data-roll>Spring Boot</li><li data-roll>gRPC</li><li data-roll>RESTful APIs</li>
+                            <li data-roll>FastAPI</li><li data-roll>Flask</li><li data-roll>Node.js</li><li data-roll>Spring Boot</li><li data-roll>gRPC</li><li data-roll>RESTful APIs</li><li data-roll>React</li><li data-roll>Tailwind CSS</li>
                         </ul>
                     </div>
                     <div class="skill-col" data-reveal>
                         <h4 class="mono">Infrastructure &amp; Data</h4>
                         <ul>
-                            <li data-roll>PostgreSQL</li><li data-roll>Apache Kafka</li><li data-roll>Apache Spark</li><li data-roll>DuckDB</li><li data-roll>Redis</li><li data-roll>Docker</li><li data-roll>AWS (EC2, S3, Lambda)</li><li data-roll>GitHub Actions</li><li data-roll>Linux</li>
+                            <li data-roll>PostgreSQL</li><li data-roll>pgvector</li><li data-roll>Apache Kafka</li><li data-roll>Apache Spark</li><li data-roll>Apache Sedona</li><li data-roll>DuckDB</li><li data-roll>Redis</li><li data-roll>Docker</li><li data-roll>AWS (EC2, S3, Lambda)</li><li data-roll>GitHub Actions</li><li data-roll>Linux</li><li data-roll>Git</li><li data-roll>Prometheus</li>
                         </ul>
                     </div>
                 </div>
                 <div class="concepts" data-reveal>
                     <span class="mono">Core concepts</span>
                     <span class="tag">Distributed Systems</span>
+                    <span class="tag">Microservices</span>
+                    <span class="tag">ETL Pipelines</span>
                     <span class="tag">Data QA &amp; Pipelines</span>
                     <span class="tag">Telemetry &amp; Benchmarking</span>
                     <span class="tag">CI/CD</span>

@@ -2,9 +2,40 @@
   "lastUpdated": "2026-12-22T08:27:09.837725",
   "projects": [
     {
+      "name": "schemaagent",
+      "displayName": "SchemaAgent \u2013 Messy Files to PostgreSQL Migrations",
+      "description": "Turns messy CSV, SQL and PDF files into PostgreSQL migrations. A rules engine masks the personal data it detects and flags 20+ data-quality issues at 27,000+ rows per second. Hybrid full-text and vector search answers questions about the data and cites the exact row or PDF page, all in under 300 MB of RAM.",
+      "tech": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "pgvector",
+        "React",
+        "TypeScript",
+        "Docker"
+      ],
+      "githubUrl": "https://github.com/rahul-challa/schemaagent",
+      "extraLinks": [
+        {
+          "label": "Live demo",
+          "url": "https://rahulchalla.com/schemaagent/",
+          "icon": "external-link"
+        }
+      ],
+      "logo": null,
+      "icon": "database",
+      "image": "assets/images/projects/schemaagent.webp",
+      "demos": [],
+      "demoUrl": "https://rahulchalla.com/schemaagent/",
+      "stars": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-21T03:38:48Z",
+      "curated": true
+    },
+    {
       "name": "wild-fire-twin",
       "displayName": "Wildfire Twin \u2013 Live California Fire Exposure Map",
-      "description": "Maps live satellite fire detections across California and projects where the wind could push them, listing the hospitals, schools and fire stations in the path with an estimated arrival time for each. You can also start a simulated fire anywhere in the state. It grew out of a UC Riverside team project, where I built the Spark and Apache Sedona streaming job and cut P95 latency by 91%, to under 19 seconds for 1,000-event bursts.",
+      "description": "Maps live satellite fire detections across California and projects where the wind could push them, checking 31,000+ hospitals, schools and fire stations and listing those in the path with an estimated arrival time for each. You can also start a simulated fire anywhere in the state. It grew out of a UC Riverside team project, where I built the Spark and Apache Sedona streaming job and cut P95 latency by 91%, to under 19 seconds for 1,000-event bursts.",
       "tech": [
         "TypeScript",
         "MapLibre",
@@ -49,9 +80,56 @@
       "curated": true
     },
     {
+      "name": "agent-trace",
+      "displayName": "AgentTrace \u2013 LLM Call Monitoring and Replay",
+      "description": "Logs every OpenAI, Anthropic and vLLM call a multi-agent system makes, with time to first token, cost, tool latency, fallbacks and answers a judge model flags as made up. Failed prompts can be replayed on two models or prompts side by side. Setup is one changed base URL, and in a benchmark with 50 concurrent streams it added about 2 ms to the first token. Streaming, fallback and replay are covered by 54 automated tests. The live demo is a recorded run of small open models.",
+      "tech": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker",
+        "asyncio",
+        "GitHub Actions"
+      ],
+      "githubUrl": "https://github.com/rahul-challa/agent-trace",
+      "extraLinks": [
+        {
+          "label": "Live demo",
+          "url": "https://rahulchalla.com/agent-trace/",
+          "icon": "external-link"
+        }
+      ],
+      "logo": null,
+      "icon": "activity",
+      "image": "assets/images/projects/agent-trace-replay.webp",
+      "demos": [
+        {
+          "src": "assets/images/projects/agent-trace-failure.gif",
+          "still": "assets/images/projects/agent-trace-failure.webp",
+          "width": 1000,
+          "height": 562,
+          "alt": "Filtering the call log to failures, opening a reply that invented a sleeping bag warranty, and tracing it back through three agents",
+          "caption": "Find a made-up answer and trace it back"
+        },
+        {
+          "src": "assets/images/projects/agent-trace-replay.gif",
+          "still": "assets/images/projects/agent-trace-replay.webp",
+          "width": 1000,
+          "height": 562,
+          "alt": "Comparing the original prompt with a stricter one: flagged answers fall from 3 of 5 to 0 of 5",
+          "caption": "Replay failures with a stricter prompt"
+        }
+      ],
+      "demoUrl": "https://rahulchalla.com/agent-trace/",
+      "stars": 0,
+      "language": "Python",
+      "updatedAt": "2026-12-21T02:48:49Z",
+      "curated": true
+    },
+    {
       "name": "TexMex",
       "displayName": "TexMex \u2013 Live LaTeX Editor for VS Code",
-      "description": "Typesets LaTeX live beside your code in VS Code, with no LaTeX to install. TexMex downloads and verifies its own engine on first use, compiles on your computer, and keeps your page, zoom and scroll position as the preview updates. It handles whole projects too, including chapters, images, local styles and bibliographies.",
+      "description": "Typesets LaTeX live beside your code in VS Code, with no LaTeX to install. TexMex downloads and verifies its own engine on first use, compiles on your computer, and keeps your page, zoom and scroll position as the preview updates. It handles whole projects too, including chapters, images, local styles and bibliographies. 1,200+ installs so far, with a 5.0 rating.",
       "tech": [
         "TypeScript",
         "VS Code API",
@@ -100,111 +178,33 @@
       "curated": true
     },
     {
-      "name": "agent-trace",
-      "displayName": "AgentTrace \u2013 LLM Call Monitoring and Replay",
-      "description": "Logs every OpenAI, Anthropic and vLLM call a multi-agent system makes, with time to first token, cost, tool latency, fallbacks and answers a judge model flags as made up. Failed prompts can be replayed on two models or prompts side by side. Setup is one changed base URL, and in a benchmark with 50 concurrent streams it added about 2 ms to the first token. The live demo is a recorded run of small open models.",
+      "name": "Raft-KV-Store",
+      "displayName": "Raft KV Store \u2013 Fault-Tolerant Key-Value Store",
+      "description": "A distributed key-value store in Go with Raft consensus written from scratch. A 5-node cluster recovers from a leader crash in a median 172 ms, and randomized fault tests kept 79,000+ operations consistent through 229 node crashes and 196 network cuts. The live demo is the same Go code compiled to WebAssembly, so you can crash the leader yourself in the browser.",
       "tech": [
-        "Python",
-        "FastAPI",
-        "PostgreSQL",
-        "Docker",
-        "asyncio",
-        "GitHub Actions"
+        "Go",
+        "gRPC",
+        "WebAssembly",
+        "Protocol Buffers",
+        "Docker"
       ],
-      "githubUrl": "https://github.com/rahul-challa/agent-trace",
+      "githubUrl": "https://github.com/rahul-challa/Raft-KV-Store",
       "extraLinks": [
         {
           "label": "Live demo",
-          "url": "https://rahulchalla.com/agent-trace/",
+          "url": "https://rahulchalla.com/Raft-KV-Store/",
           "icon": "external-link"
         }
       ],
       "logo": null,
-      "icon": "activity",
-      "image": "assets/images/projects/agent-trace-replay.webp",
-      "demos": [
-        {
-          "src": "assets/images/projects/agent-trace-failure.gif",
-          "still": "assets/images/projects/agent-trace-failure.webp",
-          "width": 1000,
-          "height": 562,
-          "alt": "Filtering the call log to failures, opening a reply that invented a sleeping bag warranty, and tracing it back through three agents",
-          "caption": "Find a made-up answer and trace it back"
-        },
-        {
-          "src": "assets/images/projects/agent-trace-replay.gif",
-          "still": "assets/images/projects/agent-trace-replay.webp",
-          "width": 1000,
-          "height": 562,
-          "alt": "Comparing the original prompt with a stricter one: flagged answers fall from 3 of 5 to 0 of 5",
-          "caption": "Replay failures with a stricter prompt"
-        }
-      ],
-      "demoUrl": "https://rahulchalla.com/agent-trace/",
-      "stars": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-21T02:48:49Z",
-      "curated": true
-    },
-    {
-      "name": "Gubernator---Distributed-API-Rate-limiter",
-      "displayName": "Distributed API Rate Limiter",
-      "description": "Secured high-traffic endpoints processing 100K+ requests per second with a distributed Go-based architecture. Cut API abuse by 99% with a highly concurrent Token Bucket algorithm, and sustained sub-millisecond latency by optimizing dual-protocol payload routing for both gRPC and REST.",
-      "tech": [
-        "Go",
-        "gRPC",
-        "REST",
-        "Token Bucket"
-      ],
-      "githubUrl": "https://github.com/rahul-challa/Gubernator---Distributed-API-Rate-limiter",
-      "extraLinks": [],
-      "logo": null,
-      "icon": "shield",
-      "image": "assets/images/projects/rate-limiter.svg",
+      "icon": "server",
+      "image": "assets/images/projects/raft-kv-store.webp",
       "demos": [],
-      "demoUrl": null,
-      "stars": 0,
-      "language": "Go",
-      "updatedAt": "2026-04-17T16:27:17Z",
-      "curated": true
-    },
-    {
-      "name": "Raft-KV-Store",
-      "displayName": "Raft KV Store",
-      "description": "Linearizable distributed key-value store in Go with a from-scratch Raft implementation, gRPC and a live in-browser cluster",
-      "tech": [
-        "Go"
-      ],
-      "githubUrl": "https://github.com/rahul-challa/Raft-KV-Store",
-      "extraLinks": [],
-      "logo": null,
-      "icon": null,
-      "image": null,
-      "demos": [],
-      "demoUrl": null,
+      "demoUrl": "https://rahulchalla.com/Raft-KV-Store/",
       "stars": 0,
       "language": "Go",
       "updatedAt": "2026-12-21T13:24:23Z",
-      "curated": false
-    },
-    {
-      "name": "schemaagent",
-      "displayName": "schemaagent",
-      "description": "Turn messy CSV, SQL and PDF exports into a PostgreSQL migration, with PII flagged and answers cited to the row. No LLM needed.",
-      "tech": [
-        "Python"
-      ],
-      "githubUrl": "https://github.com/rahul-challa/schemaagent",
-      "extraLinks": [],
-      "logo": null,
-      "icon": null,
-      "image": null,
-      "demos": [],
-      "demoUrl": null,
-      "stars": 0,
-      "language": "Python",
-      "updatedAt": "2026-12-21T03:38:48Z",
-      "curated": false
+      "curated": true
     },
     {
       "name": "counter",
@@ -318,6 +318,25 @@
       "stars": 0,
       "language": "TypeScript",
       "updatedAt": "2026-05-09T21:00:35Z",
+      "curated": false
+    },
+    {
+      "name": "Gubernator---Distributed-API-Rate-limiter",
+      "displayName": "Gubernator   Distributed API Rate limiter",
+      "description": "No description yet.",
+      "tech": [
+        "Go"
+      ],
+      "githubUrl": "https://github.com/rahul-challa/Gubernator---Distributed-API-Rate-limiter",
+      "extraLinks": [],
+      "logo": null,
+      "icon": null,
+      "image": null,
+      "demos": [],
+      "demoUrl": null,
+      "stars": 0,
+      "language": "Go",
+      "updatedAt": "2026-04-17T16:27:17Z",
       "curated": false
     },
     {

@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://rahulchalla.com/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://rahulchalla.com/assets/images/main%20page%20image.jpg</image:loc>
     </image:image>
@@ -13,11 +13,11 @@
   </url>
   <url>
     <loc>https://rahulchalla.com/llms.txt</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://rahulchalla.com/assets/Resume/Rahul%20Challa.pdf</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://rahulchalla.com/wild-fire-twin/</loc>
@@ -30,5 +30,13 @@
   <url>
     <loc>https://rahulchalla.com/agent-trace/</loc>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://rahulchalla.com/schemaagent/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://rahulchalla.com/Raft-KV-Store/</loc>
+    <lastmod>2026-12-21</lastmod>
   </url>
 </urlset>

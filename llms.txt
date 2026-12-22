@@ -4,20 +4,21 @@
 
 ## Current role
 
-- Robotics Data Engineer at Google DeepMind (contract via Adecco), Nov 2026 – present. Builds internal operator scripts, UI workflows and telemetry tools (cut manual QA overhead by 15%), debugs terminal-level faults and sensor issues (reduced downtime by 15%), and sustains a 95% data yield across training pipelines with automated session validation and anomaly detection.
+- Robotics Data Engineer, Physical AI at Google DeepMind (contract via Adecco), Nov 2026 – present. Deployed an ML model that auto-flags bad robot data before human QA (95% data yield), automated pre-shift robot inspections in Python, shipped an internal QA and robot evaluation tool (throughput up 8%), and built automated log analysis (robot downtime down 10%).
 
 ## Experience
 
-- Software Engineer, AI & Backend — Saayam for All (Aug 2026 – Nov 2026): Flask backend routing multiple LLMs at 630+ tokens/sec with sub-second latency; sub-500ms PostgreSQL search; telemetry pipeline benchmarking TTFT that cut inference delays by 94%; zero-shot classification for semantic prompt routing.
-- Graduate Researcher, Autotuning Framework — University of California, Riverside (Jul 2025 – Mar 2026): sequential reinforcement-learning model reaching 90% parameter-matching accuracy for unknown CPUs; convergence within 0.5% of a 500M+ configuration space using IPC, CPI and cache-level metrics; cross-platform profiler across 30 workloads with prediction error within 5% of ground truth.
-- Undergraduate Researcher, ASL Translation System — SOA University (Feb 2024 – Jun 2024): ensemble Random Forest classifier with 98% real-time accuracy; OpenCV pipeline tracking 21 hand landmarks; sub-500ms latency.
+- Software Engineer, AI & Backend — Saayam for All (Aug 2026 – Nov 2026): MVP multi-LLM backend with a Flask routing service at 630+ tokens/sec; sub-500ms PostgreSQL search; telemetry pipeline benchmarking TTFT and token efficiency that cut inference delays by 20%; zero-shot classification for live query routing.
+- Student Assistant, ML Research (Autotuning Framework) — University of California, Riverside (Jul 2025 – Mar 2026): sequential reinforcement-learning model reaching 90% parameter-matching accuracy on unseen CPUs; search convergence under 0.5% of 500M+ configurations using live IPC, CPI and cache metrics; cross-platform profiler across 30 workloads with prediction error within 5% of ground truth.
+- Undergraduate Research Assistant, ASL Translation System — SOA University (Feb 2024 – Jun 2024): ensemble Random Forest with 98% real-time classification accuracy; OpenCV pipeline tracking 21 hand landmarks; sub-500ms inference.
 
 ## Projects
 
+- [SchemaAgent](https://rahulchalla.com/schemaagent/): turns messy CSV, SQL and PDF files into PostgreSQL migrations. A rules engine masks the personal data it detects and flags 20+ data-quality issues at 27,000+ rows per second. Hybrid full-text and vector search answers questions about the data and cites the exact row or PDF page, all in under 300 MB of RAM. Built with Python, FastAPI, PostgreSQL, pgvector, React and TypeScript. Source: https://github.com/rahul-challa/schemaagent
 - [Wildfire Twin](https://rahulchalla.com/wild-fire-twin/): live California wildfire exposure map joining NASA satellite detections and wind data against 31,000+ hospitals, schools and emergency services (TypeScript, MapLibre, GitHub Actions). Began as a team Kafka, Spark, Apache Sedona and DuckDB pipeline at UC Riverside; native Sedona SQL cut P95 end-to-end latency by 91%, to under 19 seconds for 1,000-event bursts. Source: https://github.com/rahul-challa/wild-fire-twin
-- [TexMex](https://marketplace.visualstudio.com/items?itemName=RahulChalla.texmex): VS Code extension that typesets LaTeX live beside your code, with no LaTeX to install and 1,200+ installs. Downloads and verifies its own engine (Tectonic), compiles locally, and supports multi-file projects. Website: https://rahulchalla.com/TexMex/ Source: https://github.com/rahul-challa/TexMex
 - [AgentTrace](https://rahulchalla.com/agent-trace/): drop-in proxy and dashboard for OpenAI, Anthropic and vLLM calls (Python, FastAPI, PostgreSQL). Logs time to first token, cost, tool-call latency, fallbacks and answers a judge model flags as hallucinated, and replays failed prompts on two models or prompts side by side. Added about 2 ms to the median first token in a benchmark with 50 concurrent streams. Source: https://github.com/rahul-challa/agent-trace
-- [Distributed API Rate Limiter](https://github.com/rahul-challa/Gubernator---Distributed-API-Rate-limiter): Go token-bucket rate limiter handling 100K+ requests/sec over gRPC and REST at sub-millisecond latency; cut API abuse by 99%.
+- [TexMex](https://marketplace.visualstudio.com/items?itemName=RahulChalla.texmex): VS Code extension that typesets LaTeX live beside your code, with no LaTeX to install and 1,200+ installs. Downloads and verifies its own engine (Tectonic), compiles locally, and supports multi-file projects. Website: https://rahulchalla.com/TexMex/ Source: https://github.com/rahul-challa/TexMex
+- [Raft KV Store](https://rahulchalla.com/Raft-KV-Store/): a distributed key-value store in Go with Raft consensus written from scratch. A 5-node cluster recovers from a leader crash in a median 172 ms, and randomized fault tests kept 79,000+ operations consistent through 229 node crashes and 196 network cuts. The live demo is the same Go code compiled to WebAssembly, so you can crash the leader yourself in the browser. Source: https://github.com/rahul-challa/Raft-KV-Store
 
 ## Education
 
@@ -26,9 +27,9 @@
 
 ## Skills
 
-- AI / ML & evaluation: LLM routing and inference optimization (TTFT), reinforcement learning, zero-shot classification, human-in-the-loop evaluation, data QA and pipelines, PyTorch, scikit-learn, OpenCV, telemetry and benchmarking.
-- Languages & frameworks: Python, C++, TypeScript, Java, Go, SQL, FastAPI, Flask, Node.js, Spring Boot, gRPC, REST APIs.
-- Infrastructure & data: PostgreSQL, Apache Kafka, Apache Spark, DuckDB, Redis, Docker, AWS (EC2, S3, Lambda), CI/CD with GitHub Actions, Linux, distributed systems.
+- AI / ML: PyTorch, scikit-learn, OpenCV, ONNX Runtime, LLM APIs (OpenAI, Anthropic), LLM routing and inference optimization (TTFT), hybrid search, reinforcement learning, zero-shot classification, data QA and telemetry.
+- Languages & frameworks: Python, Java, Go, TypeScript, JavaScript, C++, SQL, FastAPI, Flask, Spring Boot, Node.js, React, Tailwind CSS, gRPC, REST APIs, microservices.
+- Infrastructure & data: PostgreSQL, pgvector, Redis, Apache Kafka, Apache Spark, Apache Sedona, DuckDB, ETL pipelines, Docker, AWS (EC2, S3, Lambda), CI/CD with GitHub Actions, Linux, Git, Prometheus, distributed systems.
 
 ## Links
 
