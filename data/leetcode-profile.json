@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-21T08:22:30.347388",
+  "lastUpdated": "2026-12-22T08:27:09.972730",
   "username": "Rahul_Challa",
-  "ranking": 451371,
+  "ranking": 451551,
   "totalSolved": 334,
   "totalQuestions": 4151,
   "easySolved": 97,
@@ -60,7 +60,6 @@
     "1785542400": 4,
     "1788652800": 4,
     "1789171200": 3,
-    "1766275200": 1,
     "1766361600": 1
   },
   "apiSource": "https://leetcode.com/graphql"

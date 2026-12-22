@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T08:22:30.170637",
+  "lastUpdated": "2026-12-22T08:27:09.837725",
   "projects": [
     {
       "name": "wild-fire-twin",
@@ -169,6 +169,25 @@
       "curated": true
     },
     {
+      "name": "Raft-KV-Store",
+      "displayName": "Raft KV Store",
+      "description": "Linearizable distributed key-value store in Go with a from-scratch Raft implementation, gRPC and a live in-browser cluster",
+      "tech": [
+        "Go"
+      ],
+      "githubUrl": "https://github.com/rahul-challa/Raft-KV-Store",
+      "extraLinks": [],
+      "logo": null,
+      "icon": null,
+      "image": null,
+      "demos": [],
+      "demoUrl": null,
+      "stars": 0,
+      "language": "Go",
+      "updatedAt": "2026-12-21T13:24:23Z",
+      "curated": false
+    },
+    {
       "name": "schemaagent",
       "displayName": "schemaagent",
       "description": "Turn messy CSV, SQL and PDF exports into a PostgreSQL migration, with PII flagged and answers cited to the row. No LLM needed.",
@@ -280,25 +299,6 @@
       "stars": 0,
       "language": "C++",
       "updatedAt": "2026-06-20T01:20:16Z",
-      "curated": false
-    },
-    {
-      "name": "Raft-KV-Store",
-      "displayName": "Raft KV Store",
-      "description": "No description yet.",
-      "tech": [
-        "Go"
-      ],
-      "githubUrl": "https://github.com/rahul-challa/Raft-KV-Store",
-      "extraLinks": [],
-      "logo": null,
-      "icon": null,
-      "image": null,
-      "demos": [],
-      "demoUrl": null,
-      "stars": 0,
-      "language": "Go",
-      "updatedAt": "2026-06-19T22:03:48Z",
       "curated": false
     },
     {
