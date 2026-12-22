@@ -393,9 +393,25 @@
             <span class="tag tag-solid">2026</span>
           </div>
         </div>
-        <a class="work-frame" href="https://github.com/rahul-challa/schemaagent" target="_blank" rel="noopener noreferrer" data-cursor="View &#8599;" aria-label="SchemaAgent – Messy Files to PostgreSQL Migrations on GitHub">
-          <div class="work-img"><img src="assets/images/projects/schemaagent.webp" alt="" loading="lazy"></div>
-        </a>
+        <div class="work-demos">
+          <a class="work-frame work-frame-demo" href="https://rahulchalla.com/schemaagent/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/schemaagent-scan.webp">
+              <img src="assets/images/projects/schemaagent-scan.gif" width="1000" height="562" alt="Scanning a messy hospital CSV, filtering to the 9 columns with personal data, then opening the row behind a duplicate patient ID" loading="lazy">
+            </picture>
+          </a>
+          <a class="work-frame work-frame-demo" href="https://rahulchalla.com/schemaagent/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/schemaagent-ask.webp">
+              <img src="assets/images/projects/schemaagent-ask.gif" width="1000" height="562" alt="Scrolling the generated PostgreSQL migration, asking which orders have totals that do not add up, and opening the cited row" loading="lazy">
+            </picture>
+          </a>
+          <fieldset class="demo-switch">
+            <legend>SchemaAgent – Messy Files to PostgreSQL Migrations demos</legend>
+            <label><input type="radio" name="demo-schemaagent" checked><span>Scan a messy CSV for personal data and errors</span></label>
+            <label><input type="radio" name="demo-schemaagent"><span>Get the migration, then ask about the data</span></label>
+          </fieldset>
+        </div>
         <p class="work-desc">Turns messy CSV, SQL and PDF files into PostgreSQL migrations. A rules engine masks the personal data it detects and flags 20+ data-quality issues at 27,000+ rows per second. Hybrid full-text and vector search answers questions about the data and cites the exact row or PDF page, all in under 300 MB of RAM.</p>
         <div class="work-links">
           <a href="https://github.com/rahul-challa/schemaagent" target="_blank" rel="noopener noreferrer">Code &#8599;</a>
@@ -526,9 +542,25 @@
             <span class="tag tag-solid">2026</span>
           </div>
         </div>
-        <a class="work-frame" href="https://github.com/rahul-challa/Raft-KV-Store" target="_blank" rel="noopener noreferrer" data-cursor="View &#8599;" aria-label="Raft KV Store – Fault-Tolerant Key-Value Store on GitHub">
-          <div class="work-img"><img src="assets/images/projects/raft-kv-store.webp" alt="" loading="lazy"></div>
-        </a>
+        <div class="work-demos">
+          <a class="work-frame work-frame-demo" href="https://rahulchalla.com/Raft-KV-Store/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/raft-crash.webp">
+              <img src="assets/images/projects/raft-crash.gif" width="1000" height="562" alt="Writing 20 keys, crashing the leader, and watching another node take over in 219 ms while writes keep working" loading="lazy">
+            </picture>
+          </a>
+          <a class="work-frame work-frame-demo" href="https://rahulchalla.com/Raft-KV-Store/" target="_blank" rel="noopener noreferrer" data-cursor="Open &#8599;">
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/images/projects/raft-network.webp">
+              <img src="assets/images/projects/raft-network.gif" width="1000" height="562" alt="Cutting three of five nodes off the network so writes are refused, then restoring them and writing again" loading="lazy">
+            </picture>
+          </a>
+          <fieldset class="demo-switch">
+            <legend>Raft KV Store – Fault-Tolerant Key-Value Store demos</legend>
+            <label><input type="radio" name="demo-Raft-KV-Store" checked><span>Crash the leader and watch another take over</span></label>
+            <label><input type="radio" name="demo-Raft-KV-Store"><span>Cut the network until writes are refused</span></label>
+          </fieldset>
+        </div>
         <p class="work-desc">A distributed key-value store in Go with Raft consensus written from scratch. A 5-node cluster recovers from a leader crash in a median 172 ms, and randomized fault tests kept 79,000+ operations consistent through 229 node crashes and 196 network cuts. The live demo is the same Go code compiled to WebAssembly, so you can crash the leader yourself in the browser.</p>
         <div class="work-links">
           <a href="https://github.com/rahul-challa/Raft-KV-Store" target="_blank" rel="noopener noreferrer">Code &#8599;</a>

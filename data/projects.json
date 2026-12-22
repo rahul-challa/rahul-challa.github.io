@@ -24,8 +24,25 @@
       ],
       "logo": null,
       "icon": "database",
-      "image": "assets/images/projects/schemaagent.webp",
-      "demos": [],
+      "image": "assets/images/projects/schemaagent-scan.webp",
+      "demos": [
+        {
+          "src": "assets/images/projects/schemaagent-scan.gif",
+          "still": "assets/images/projects/schemaagent-scan.webp",
+          "width": 1000,
+          "height": 562,
+          "alt": "Scanning a messy hospital CSV, filtering to the 9 columns with personal data, then opening the row behind a duplicate patient ID",
+          "caption": "Scan a messy CSV for personal data and errors"
+        },
+        {
+          "src": "assets/images/projects/schemaagent-ask.gif",
+          "still": "assets/images/projects/schemaagent-ask.webp",
+          "width": 1000,
+          "height": 562,
+          "alt": "Scrolling the generated PostgreSQL migration, asking which orders have totals that do not add up, and opening the cited row",
+          "caption": "Get the migration, then ask about the data"
+        }
+      ],
       "demoUrl": "https://rahulchalla.com/schemaagent/",
       "stars": 0,
       "language": "Python",
@@ -198,8 +215,25 @@
       ],
       "logo": null,
       "icon": "server",
-      "image": "assets/images/projects/raft-kv-store.webp",
-      "demos": [],
+      "image": "assets/images/projects/raft-crash.webp",
+      "demos": [
+        {
+          "src": "assets/images/projects/raft-crash.gif",
+          "still": "assets/images/projects/raft-crash.webp",
+          "width": 1000,
+          "height": 562,
+          "alt": "Writing 20 keys, crashing the leader, and watching another node take over in 219 ms while writes keep working",
+          "caption": "Crash the leader and watch another take over"
+        },
+        {
+          "src": "assets/images/projects/raft-network.gif",
+          "still": "assets/images/projects/raft-network.webp",
+          "width": 1000,
+          "height": 562,
+          "alt": "Cutting three of five nodes off the network so writes are refused, then restoring them and writing again",
+          "caption": "Cut the network until writes are refused"
+        }
+      ],
       "demoUrl": "https://rahulchalla.com/Raft-KV-Store/",
       "stars": 0,
       "language": "Go",
