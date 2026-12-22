@@ -2,14 +2,14 @@
 
 What's left to take rahulchalla.com from "finished portfolio" to a fully polished website, plus notes for maintaining it. This file is not published to the site (see `_config.yml`).
 
-Last updated: 2026-11-15
+Last updated: 2026-12-22
 
 ## Setup still pending (accounts only Rahul can access)
 
 These are built into the site and switch on as soon as the key or account exists.
 
 - [ ] **Email routing for `mail@rahulchalla.com`**: Cloudflare dashboard → rahulchalla.com → Email → Email Routing. Enable it, add a custom address `mail` → forward to your Gmail, verify the Gmail. Cloudflare adds the MX records itself. Until this is on, mail sent to `mail@rahulchalla.com` bounces.
-- [ ] **Contact form key**: get a free access key at https://web3forms.com using `mail@rahulchalla.com`. Paste it into `index.html` in place of `YOUR_WEB3FORMS_ACCESS_KEY`. Until then, "Send" opens the visitor's email app instead.
+- [x] **Contact form key**: added 2026-12-22 and tested. The form sends through Web3Forms; the key is in `index.html` and is safe to be public.
 - [ ] **Analytics token**: Cloudflare dashboard → Analytics & Logs → Web Analytics → Add a site → `rahulchalla.com` → copy the token from the snippet. Replace `YOUR_CF_ANALYTICS_TOKEN` in both `index.html` and `404.html`.
 - [ ] **Search engines**: submit `sitemap.xml` in Google Search Console, request indexing for the homepage, and import the site into Bing Webmaster Tools (powers ChatGPT search and Copilot).
 - [ ] **Profile links**: put `https://rahulchalla.com` in the website field on LinkedIn, GitHub (profile and README), LeetCode and the VS Code Marketplace publisher page.

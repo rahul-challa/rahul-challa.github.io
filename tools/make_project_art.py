@@ -213,60 +213,7 @@ def credit():
     return svg(b)
 
 
-# ---------------------------------------------------------------- Rate limiter
-def ratelimiter():
-    random.seed(3)
-    b = ''
-    b += text(40, 84, 'TOKEN BUCKET · DISTRIBUTED', 18, MUTED)
-    # incoming requests (left)
-    for i in range(9):
-        y = 190 + i * 46
-        proto = 'gRPC' if i % 3 else 'REST'
-        b += text(40, y + 6, proto, 15, MUTED)
-        length = random.uniform(140, 260)
-        b += f'<line x1="100" y1="{y}" x2="{100 + length:.0f}" y2="{y}" stroke="{WHITE}" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>'
-        b += f'<circle cx="{100 + length:.0f}" cy="{y}" r="6" fill="{WHITE}"/>'
-    # bucket
-    bx, by, bw, bh = 430, 200, 340, 380
-    b += text(bx + bw / 2, 120, 'TOKEN REFILL', 16, CLAY, anchor='middle')
-    b += f'<path d="M{bx} {by} L{bx + 30} {by + bh} L{bx + bw - 30} {by + bh} L{bx + bw} {by}" fill="{PANEL}" stroke="{TEXT}" stroke-width="4" stroke-linejoin="round"/>'
-    # falling tokens
-    for i, yy in enumerate([150, 178]):
-        b += f'<circle cx="{bx + bw / 2 + (i * 30 - 15)}" cy="{yy}" r="11" fill="{CLAY}"/>'
-    # tokens inside
-    for row in range(7):
-        n = 9 - (row % 2)
-        for k in range(n):
-            cx = bx + 58 + k * 30 + (15 if row % 2 else 0) + row * 1.5
-            cy = by + bh - 30 - row * 28
-            if cx < bx + bw - 50 - row * 2:
-                b += f'<circle cx="{cx:.0f}" cy="{cy:.0f}" r="12" fill="{CLAY if row < 5 else CLAY_DEEP}"/>'
-    # outputs (right)
-    outs = [('200 OK', CLAY), ('200 OK', CLAY), ('200 OK', CLAY), ('429', MUTED), ('200 OK', CLAY), ('429', MUTED)]
-    for i, (label, c) in enumerate(outs):
-        y = 220 + i * 62
-        b += f'<line x1="790" y1="{y}" x2="980" y2="{y}" stroke="{c}" stroke-width="3" stroke-linecap="round" stroke-dasharray="{"0" if c == CLAY else "6 8"}"/>'
-        b += f'<rect x="996" y="{y - 20}" width="{120 if c == CLAY else 80}" height="40" rx="20" fill="{c}" fill-opacity="{1 if c == CLAY else 0.2}"/>'
-        b += text(996 + (60 if c == CLAY else 40), y + 6, label, 16, BG if c == CLAY else TEXT, anchor='middle', weight=600)
-    b += text(1160, 84, 'GO · gRPC · REST', 18, MUTED, anchor='end')
-    # stats row
-    b += f'<line x1="40" y1="640" x2="1160" y2="640" stroke="{LINE}"/>'
-    stats = [('100K+', 'requests / sec', WHITE), ('−99%', 'API abuse', CLAY), ('<1 ms', 'P99 latency', CLAY)]
-    for i, (v, l, c) in enumerate(stats):
-        x = 40 + i * 380
-        b += text(x, 715, v, 56, c, SANS, 600, extra='letter-spacing="-2"')
-        b += text(x, 750, l.upper(), 15, MUTED)
-    # throughput sparkline
-    pts = []
-    for i in range(57):
-        x = 40 + i * 20
-        y = 860 - (0.55 + 0.3 * math.sin(i / 4.2) + random.uniform(-0.06, 0.06)) * 70
-        pts.append(f'{x},{y:.0f}')
-    b += f'<polyline points="{" ".join(pts)}" fill="none" stroke="{CLAY}" stroke-width="3" stroke-linejoin="round"/>'
-    return svg(b)
-
-
-for name, fn in [('wildfire-twin', wildfire), ('texmex', texmex), ('private-credit', credit), ('rate-limiter', ratelimiter)]:
+for name, fn in [('wildfire-twin', wildfire), ('texmex', texmex), ('private-credit', credit)]:
     with open(f'{OUT}/{name}.svg', 'w', encoding='utf-8') as f:
         f.write(fn())
     print('wrote', f'{OUT}/{name}.svg')
